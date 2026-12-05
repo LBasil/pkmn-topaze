@@ -544,8 +544,8 @@
   "fr": "Désolé, la ville est fermée tant\\nque les POKéMON du zoo ne sont pas\\lrattrapés.\\pDes voleurs sont en liberté.\\nPersonne n'entre ni ne sort ici."
  },
  "FuchsiaCity_Text_PoliceVolcano": {
-  "en": "The sea road south is closed.\\pThe SEAFOAM volcano erupted and\\nthe water is molten rock.\\pLooking for CHRONDROLIA? Go back\\nto GRENALUX and SURF south.",
-  "fr": "La route maritime du sud est\\nfermée.\\pLe volcan SEAFOAM est entré en\\néruption et l'eau est de la roche\\len fusion.\\pTu cherches CHRONDROLIA ? Retourne\\nà GRENALUX et SURF vers le sud."
+  "en": "The sea road south is closed.\\pThe SEAFOAM volcano erupted and\\nthe water is molten rock.\\pLooking for CHRONDROLIA? Once\\nHEMATOWN is free, go back to\\lGRENALUX and SURF south.",
+  "fr": "La route maritime du sud est\\nfermée.\\pLe volcan d'ÉCUME est entré en\\néruption et l'eau est de la roche\\len fusion.\\pTu cherches CHRONDROLIA ? Une fois\\nHEMATOWN libérée, retourne à\\lGRENALUX et SURFE vers le sud."
  },
  "FuchsiaCity_Text_ProcheThibault_After": {
   "en": "The sea is calm now. Thanks for the\\nfight, {PLAYER}.",

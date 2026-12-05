@@ -160,8 +160,9 @@ FuchsiaCity_Text_PoliceVolcano::
     .string "The sea road south is closed.\p"
     .string "The SEAFOAM volcano erupted and\n"
     .string "the water is molten rock.\p"
-    .string "Looking for CHRONDROLIA? Go back\n"
-    .string "to GRENALUX and SURF south.$"
+    .string "Looking for CHRONDROLIA? Once\n"
+    .string "HEMATOWN is free, go back to\l"
+    .string "GRENALUX and SURF south.$"
 
 FuchsiaCity_Text_ProcheThibault_Intro::
 	.string "{PLAYER}! The tide is perfect today.\n"

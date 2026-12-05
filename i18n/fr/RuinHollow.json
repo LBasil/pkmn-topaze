@@ -13,7 +13,7 @@
  },
  "RuinHollow_Text_Quest0_Ask": {
   "en": "Bring me an ULTRA BALL and I give\\nyou a SPELL TAG.",
-  "fr": "Apporte-moi une ULTRA BALL et je te\\ndonne un TALISMAN."
+  "fr": "Apporte-moi une HYPER BALL et je te\\ndonne un TALISMAN."
  },
  "RuinHollow_Text_Quest0_Done": {
   "en": "Thank you, dear. A SPELL TAG for\\nyou.",
@@ -21,7 +21,7 @@
  },
  "RuinHollow_Text_Quest0_MissT": {
   "en": "One ULTRA BALL, please.",
-  "fr": "Une ULTRA BALL, s'il te plaît."
+  "fr": "Une HYPER BALL, s'il te plaît."
  },
  "RuinHollow_Text_Quest0_NoRoomT": {
   "en": "Your BAG is full. Make room, then\\ncome back.",
