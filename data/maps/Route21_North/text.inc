@@ -48,3 +48,11 @@ Route21_North_Text_CueBallDefeat::
 Route21_North_Text_CueBallPostBattle::
 	.string "うきやすそう　だと？\n"
 	.string "うるせー　おおきな　おせわだッ！$"
+
+Route21_North_Text_SeaClosed::
+    .string "A coast guard shouts through a\n"
+    .string "megaphone from his boat.\p"
+    .string "Turn back! ONYBRIS ships were\n"
+    .string "spotted on the southern sea.\p"
+    .string "Nobody sails south until HEMATOWN\n"
+    .string "is free again!$"

@@ -11,6 +11,10 @@
   "en": "I can't catch anything good.\\nNot one good POKéMON to be had!",
   "fr": "J'attrape rien de bien.\\nPas un seul bon POKéMON !"
  },
+ "Route21_North_Text_SeaClosed": {
+  "en": "A coast guard shouts through a\\nmegaphone from his boat.\\pTurn back! ONYBRIS ships were\\nspotted on the southern sea.\\pNobody sails south until HEMATOWN\\nis free again!",
+  "fr": "Un garde-côte crie dans un\\nmégaphone depuis son bateau.\\pDemi-tour ! Des navires d'ONYBRIS\\nont été vus sur la mer du sud.\\pPersonne ne descend au sud tant\\nqu'HEMATOWN n'est pas libérée !"
+ },
  "Route21_North_Text_SpencerDefeat": {
   "en": "Ayah!",
   "fr": "Ayah !"
