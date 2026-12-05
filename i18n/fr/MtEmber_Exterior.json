@@ -9,7 +9,7 @@
  },
  "MtEmber_Exterior_Text_BethPostBattle": {
   "en": "When lava at the surface of magma\\nhardens, and the magma inside flows\\lout, caverns are left behind.",
-  "fr": "Quand la lave à la surface du magma\\ndurcit, et que le magma à\\ll'intérieur s'écoule, des cavernes\\nrestent."
+  "fr": "Quand la lave à la surface du magma\\ndurcit, et que le magma à\\ll'intérieur s'écoule, des cavernes\\lrestent."
  },
  "MtEmber_Exterior_Text_FirstPasswordGoldeen": {
   "en": "What, you forgot the password?\\nThere're actually two.\\pThe first one's “GOLDEEN need\\nlog.”\\pAnd the second one is…",

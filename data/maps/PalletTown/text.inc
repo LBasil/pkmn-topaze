@@ -233,7 +233,7 @@ PalletTown_Text_RanchOakIntro::
     .string "restless, as if they felt something.\p"
     .string "That is why I brought three POKé\n"
     .string "BALLS with me today. {PLAYER}, {RIVAL},\l"
-    .string "you have both waited long\n"
+    .string "you have both waited long\l"
     .string "enough, and--$"
 
 PalletTown_Text_RanchTrackersHowl::
@@ -326,7 +326,7 @@ PalletTown_Text_SceneryMineOpen::
 PalletTown_Text_RefAsk::
 	.string "AYA: I run the first REFUGE post. Our\n"
 	.string "first rule: nobody goes hungry.\l"
-	.string "POKéMON hurt in the wild have\n"
+	.string "POKéMON hurt in the wild have\l"
 	.string "nowhere to go but here.\p"
 	.string "I need five POTIONS for the new\n"
 	.string "arrivals. Can you spare them?$"

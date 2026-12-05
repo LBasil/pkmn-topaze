@@ -45,7 +45,7 @@
  },
  "Route11_Text_DavePostBattle": {
   "en": "Tch...\\nMen in black dug through the\\pDIGLETT burrows and scared them.\\nThe tunnel is a mess.",
-  "fr": "Tch… Des hommes en noir ont fouillé\\nles terriers de TAUPIQUEUR et les\\lont effrayés. Le tunnel est un\\ndésastre."
+  "fr": "Tch… Des hommes en noir ont fouillé\\nles terriers de TAUPIQUEUR et les\\lont effrayés. Le tunnel est un\\ldésastre."
  },
  "Route11_Text_DiglettsCave": {
   "en": "DIGLETT'S CAVE",
@@ -85,7 +85,7 @@
  },
  "Route11_Text_EddiePostBattle": {
   "en": "I dig burrows with my POKéMON.\\nMen in black asked me for the\\pquickest way underground. Weird.",
-  "fr": "Je creuse des terriers avec mes\\nPOKéMON. Des hommes en noir m'ont\\ldemandé le chemin le plus rapide\\nsous terre. Bizarre."
+  "fr": "Je creuse des terriers avec mes\\nPOKéMON. Des hommes en noir m'ont\\ldemandé le chemin le plus rapide\\lsous terre. Bizarre."
  },
  "Route11_Text_HugoDefeat": {
   "en": "Atcha!\\nDidn't go my way!",

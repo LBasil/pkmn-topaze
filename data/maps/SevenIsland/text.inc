@@ -39,7 +39,7 @@ SevenIsland_Text_IslandVirtuallyUntouched::
 SevenIsland_Text_Lord1::
     .string "WALLACE: Beauty and strength should\n"
     .string "rule together. Shall we see if your\l"
-    .string "crown is as beautiful as it is\n"
+    .string "crown is as beautiful as it is\l"
     .string "heavy?$"
 
 SevenIsland_Text_Lord2::
@@ -65,7 +65,7 @@ SevenIsland_Text_LordIdle::
 SevenIsland_Text_RefAsk::
     .string "PAXTON: This is the last post. The\n"
     .string "hunters' leader is somewhere near.\l"
-    .string "Beat his two henchmen and he will\n"
+    .string "Beat his two henchmen and he will\l"
     .string "show up.$"
 
 SevenIsland_Text_RefHunter1::

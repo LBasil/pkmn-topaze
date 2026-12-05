@@ -33,11 +33,11 @@
  },
  "FuchsiaCity_SafariZone_Entrance_Text_KeeperHello": {
   "en": "KEEPER: Welcome to the REFUGE.\\nSince the BALLS vanished, rare\\lPOKéMON hide in the park.\\pI keep a record of every species\\nyou have befriended.",
-  "fr": "GARDIEN : Bienvenue au REFUGE.\\nDepuis la disparition des BALLS,\\lles POKéMON rares se cachent dans\\nle parc.\\pJe tiens un registre de chaque\\nespèce dont tu t'es fait un ami."
+  "fr": "GARDIEN : Bienvenue au REFUGE.\\nDepuis la disparition des BALLS,\\lles POKéMON rares se cachent dans\\lle parc.\\pJe tiens un registre de chaque\\nespèce dont tu t'es fait un ami."
  },
  "FuchsiaCity_SafariZone_Entrance_Text_KeeperNone": {
   "en": "KEEPER: Nothing new this time.\\nMilestones: 100, 150, 200, 250 and\\l300 species. Keep exploring!",
-  "fr": "GARDIEN : Rien de nouveau cette\\nfois. Paliers : 100, 150, 200, 250\\let 300 espèces. Continue\\nd'explorer !"
+  "fr": "GARDIEN : Rien de nouveau cette\\nfois. Paliers : 100, 150, 200, 250\\let 300 espèces. Continue\\ld'explorer !"
  },
  "FuchsiaCity_SafariZone_Entrance_Text_KeeperShopAsk": {
   "en": "KEEPER: Would you like to see the\\nREFUGE MARKET?",
@@ -81,7 +81,7 @@
  },
  "FuchsiaCity_SafariZone_Entrance_Text_RefugeGift": {
   "en": "Since the POKé BALLS vanished, the\\nwild POKéMON left the world.\\lOnly this PARK still shelters them.\\pThe Warden asked me to give you these\\nsix partners. Take good care of them.",
-  "fr": "Depuis la disparition des POKé\\nBALLS, les POKéMON sauvages ont\\lquitté le monde. Seul ce PARC les\\nabrite encore.\\pLe Gardien m'a demandé de te donner\\nces six partenaires. Prends-en\\lsoin."
+  "fr": "Depuis la disparition des POKé\\nBALLS, les POKéMON sauvages ont\\lquitté le monde. Seul ce PARC les\\labrite encore.\\pLe Gardien m'a demandé de te donner\\nces six partenaires. Prends-en\\lsoin."
  },
  "FuchsiaCity_SafariZone_Entrance_Text_RefugeGift2": {
   "en": "The SAFARI ZONE is the last refuge.\\nCome in whenever you wish.",

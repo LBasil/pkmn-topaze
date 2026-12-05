@@ -13,7 +13,7 @@
  },
  "VictoryRoad_1F_Text_NurseHeal": {
   "en": "I am the road's NURSE. I set up\\nnext to this ladder, where the\\lair feels wrong.\\pThe ONYBRIS crews went down\\nthere and the tunnel behind you\\lwas brought down. Heal up first.",
-  "fr": "Je suis l'INFIRMIÈRE de la route.\\nJe me suis installée près de cette\\léchelle, où l'air me semble\\nétrange.\\pLes équipes d'ONYBRIS sont\\ndescendues là et le tunnel derrière\\ltoi a été abattu. Soigne-toi\\nd'abord."
+  "fr": "Je suis l'INFIRMIÈRE de la route.\\nJe me suis installée près de cette\\léchelle, où l'air me semble\\létrange.\\pLes équipes d'ONYBRIS sont\\ndescendues là et le tunnel derrière\\ltoi a été abattu. Soigne-toi\\ld'abord."
  },
  "VictoryRoad_1F_Text_NurseHealed": {
   "en": "All better! Come back any time.",

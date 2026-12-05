@@ -213,7 +213,7 @@
  },
  "Route8_Text_TimeHint": {
   "en": "A hiker mutters: I left at dawn and\\narrived at dusk. The walk took ten\\pminutes.",
-  "fr": "Un randonneur marmonne : je suis\\nparti à l'aube et arrivé au\\lcrépuscule. La marche a duré dix\\nminutes."
+  "fr": "Un randonneur marmonne : je suis\\nparti à l'aube et arrivé au\\lcrépuscule. La marche a duré dix\\lminutes."
  },
  "Route8_Text_UndergroundPathSign": {
   "en": "UNDERGROUND PATH\\nBOURG QUARTZ - SPINELLIA",

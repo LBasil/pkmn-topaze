@@ -1,7 +1,7 @@
 {
  "TwoIsland_Text_AddedMerchandiseForLostelle": {
   "en": "I can't tell you how grateful I am\\nfor your rescue of LOSTELLE.\\pThanks to your feat, the people of\\nTHREE ISLAND have changed their\\lattitudes about KANTO people.\\pAnd, I'm from KANTO, you see.\\pThe people of THREE ISLAND\\nhelped me add to my merchandise.",
-  "fr": "Je peux pas dire à quel point je\\nte suis reconnaissant d'avoir sauvé\\lLOSTELLE.\\pGrâce à ton exploit, les habitants\\nde L'ÎLE TROIS ont changé\\ld'attitude envers les gens de\\nKANTO.\\pEt je viens de KANTO, tu vois.\\pLes habitants de L'ÎLE TROIS m'ont\\naidé à étoffer ma marchandise."
+  "fr": "Je peux pas dire à quel point je\\nte suis reconnaissant d'avoir sauvé\\lLOSTELLE.\\pGrâce à ton exploit, les habitants\\nde L'ÎLE TROIS ont changé\\ld'attitude envers les gens de\\lKANTO.\\pEt je viens de KANTO, tu vois.\\pLes habitants de L'ÎLE TROIS m'ont\\naidé à étoffer ma marchandise."
  },
  "TwoIsland_Text_BringingItemsFromDistantLands": {
   "en": "Oh, hello, {PLAYER}!\\nWelcome!\\pI've started bringing in items from\\ndistant lands.\\pI've got some rare items in, too.\\nPlease have a look!",
@@ -57,7 +57,7 @@
  },
  "TwoIsland_Text_LordEarly": {
   "en": "KAREN: Not yet. The old LEAGUE\\nand the MASTERS must fall first.\\lFLORA will tell you the way.",
-  "fr": "KAREN : Pas encore. L'ancienne\\nLIGUE et les MAÎTRES doivent\\ld'abord tomber. FLORA te dira le\\nchemin."
+  "fr": "KAREN : Pas encore. L'ancienne\\nLIGUE et les MAÎTRES doivent\\ld'abord tomber. FLORA te dira le\\lchemin."
  },
  "TwoIsland_Text_LordIdle": {
   "en": "KAREN: The islands are quiet. I look\\nafter them, as I always have.",

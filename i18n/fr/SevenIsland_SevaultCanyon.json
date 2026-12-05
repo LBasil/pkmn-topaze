@@ -221,7 +221,7 @@
  },
  "SevenIsland_SevaultCanyon_Text_SceneGiovanniKnew": {
   "en": "GIOVANNI: I knew I would find you\\nboth here. The strong always end\\lup at the top of the world.",
-  "fr": "GIOVANNI : Je savais que je vous\\ntrouverais tous les deux ici. Les\\lforts finissent toujours au sommet\\ndu monde."
+  "fr": "GIOVANNI : Je savais que je vous\\ntrouverais tous les deux ici. Les\\lforts finissent toujours au sommet\\ldu monde."
  },
  "SevenIsland_SevaultCanyon_Text_SceneRed1": {
   "en": "...",
@@ -233,7 +233,7 @@
  },
  "SevenIsland_SevaultCanyon_Text_SceneSilver1": {
   "en": "SILVER: ...You came. All the way\\nto the edge of time.\\pThe ECHO showed me something.\\nA boy in a dark room, waiting\\lfor a man who never came back.",
-  "fr": "SILVER : …T'as fait le voyage.\\nJusqu'au bord du temps.\\pL'ÉCHO m'a montré quelque chose. Un\\ngarçon dans une pièce sombre,\\lattendant un homme qui est jamais\\nrevenu."
+  "fr": "SILVER : …T'as fait le voyage.\\nJusqu'au bord du temps.\\pL'ÉCHO m'a montré quelque chose. Un\\ngarçon dans une pièce sombre,\\lattendant un homme qui est jamais\\lrevenu."
  },
  "SevenIsland_SevaultCanyon_Text_SceneSilver2": {
   "en": "SILVER: Afraid?! You left me alone!\\pI became strong so you would\\nlook at me. Just once.",
@@ -261,7 +261,7 @@
  },
  "SevenIsland_SevaultCanyon_Text_SceneSilverRed": {
   "en": "SILVER: RED trains here again, on\\nthe highest peak. I came for a\\lrematch. He has not answered yet.",
-  "fr": "SILVER : RED s'entraîne de nouveau\\nici, sur le plus haut pic. Je suis\\lvenu pour une revanche. Il a pas\\nencore répondu."
+  "fr": "SILVER : RED s'entraîne de nouveau\\nici, sur le plus haut pic. Je suis\\lvenu pour une revanche. Il a pas\\lencore répondu."
  },
  "SevenIsland_SevaultCanyon_Text_SummitLocked": {
   "en": "A dark passage climbs into the\\nclouds. The ECHO is still silent.",
@@ -313,7 +313,7 @@
  },
  "SevenIsland_SevaultCanyon_Text_W3Intro": {
   "en": "I am the last guardian of the\\ndreamers. The eon twins and the\\lwish star rest behind me.",
-  "fr": "Je suis le dernier gardien des\\nrêveurs. Les jumeaux de l'éon et\\ll'étoile des vœux reposent derrière\\nmoi."
+  "fr": "Je suis le dernier gardien des\\nrêveurs. Les jumeaux de l'éon et\\ll'étoile des vœux reposent derrière\\lmoi."
  },
  "SevenIsland_SevaultCanyon_Text_W3Post": {
   "en": "Go. Be gentle with them.",

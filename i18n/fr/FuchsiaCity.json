@@ -145,7 +145,7 @@
  },
  "FuchsiaCity_Text_DockGuide0": {
   "en": "Seven ferries leave from this dock.\\nEchoes and time, tides and capture,\\planterns and calm shores, babies\\nand trades, dusk, the scribe and\\pthe seasons. Ask them all.",
-  "fr": "Sept ferrys partent de ce port.\\nÉchos et temps, marées et capture,\\llanternes et rivages calmes, bébés\\net échanges, crépuscule, scribe et\\lsaisons. Demande-les tous."
+  "fr": "Sept ferrys partent de ce port.\\nÉchos et temps, marées et capture,\\llanternes et rivages calmes, bébés\\let échanges, crépuscule, scribe et\\lsaisons. Demande-les tous."
  },
  "FuchsiaCity_Text_DuskFerrywoman_Ask0": {
   "en": "The GROVE OF WHISPERS: spirits\\ndrift between the trees. Visit?",
@@ -429,7 +429,7 @@
  },
  "FuchsiaCity_Text_Ferry_Closed": {
   "en": "The ferry is not running. The\\nclocks of the routes are still\\punread. Come back when you know why\\nthey stopped.",
-  "fr": "Le ferry ne circule pas. Les\\nhorloges des routes sont encore\\lillisibles. Reviens quand tu sauras\\npourquoi elles se sont arrêtées."
+  "fr": "Le ferry ne circule pas. Les\\nhorloges des routes sont encore\\lillisibles. Reviens quand tu sauras\\lpourquoi elles se sont arrêtées."
  },
  "FuchsiaCity_Text_Ferry_Gate": {
   "en": "The tide says no, {PLAYER}.",
@@ -537,7 +537,7 @@
  },
  "FuchsiaCity_Text_PoliceBadge": {
   "en": "The thieves slipped away, so we\\nkeep watch. Only trainers who can\\lprove themselves may pass.\\pBeat the GYM LEADER first, kid.",
-  "fr": "Les voleurs se sont échappés, alors\\non monte la garde. Seuls les\\ldresseurs qui ont fait leurs\\npreuves peuvent passer.\\pBats d'abord le CHAMPION."
+  "fr": "Les voleurs se sont échappés, alors\\non monte la garde. Seuls les\\ldresseurs qui ont fait leurs\\lpreuves peuvent passer.\\pBats d'abord le CHAMPION."
  },
  "FuchsiaCity_Text_PoliceRaid": {
   "en": "Sorry, the town is sealed until the\\nzoo POKéMON are rounded up.\\pThieves are on the loose. Nobody\\ngoes in or out this way.",

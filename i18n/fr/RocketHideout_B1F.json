@@ -1,11 +1,11 @@
 {
  "RocketHideout_B1F_Text_Entry1": {
   "en": "Fresh blue paint, new lights, a new\\ndesk. But under the paint, a faded\\lred R still shows through.\\p",
-  "fr": "Peinture bleue fraîche, nouvelles\\nlumières, nouveau bureau. Mais sous\\lla peinture, un R rouge délavé\\ntransparaît."
+  "fr": "Peinture bleue fraîche, nouvelles\\nlumières, nouveau bureau. Mais sous\\lla peinture, un R rouge délavé\\ltransparaît."
  },
  "RocketHideout_B1F_Text_Entry2": {
   "en": "ROCKET abandoned this base long\\nago. Now somebody has taken it\\lback, one blue room at a time.",
-  "fr": "ROCKET a abandonné cette base il y\\na longtemps. Maintenant quelqu'un\\ll'a reprise, une salle bleue à la\\nfois."
+  "fr": "ROCKET a abandonné cette base il y\\na longtemps. Maintenant quelqu'un\\ll'a reprise, une salle bleue à la\\lfois."
  },
  "RocketHideout_B1F_Text_Grunt1Defeat": {
   "en": "Oww!\\nBeaten!",
@@ -29,7 +29,7 @@
  },
  "RocketHideout_B1F_Text_Grunt2PostBattle": {
   "en": "ONYBRIS paid for the paint. The\\nrest of the floor is still ROCKET's\\lold mess. Watch your step.\\pThis branch pays for the whole\\nnetwork. Touch it and you answer\\lto VESPER.",
-  "fr": "ONYBRIS a payé la peinture. Le\\nreste de l'étage est encore le\\lvieux bazar de ROCKET. Fais\\nattention où tu marches.\\pCette succursale finance tout le\\nréseau. Touche-la et tu auras\\laffaire à VESPER."
+  "fr": "ONYBRIS a payé la peinture. Le\\nreste de l'étage est encore le\\lvieux bazar de ROCKET. Fais\\lattention où tu marches.\\pCette succursale finance tout le\\nréseau. Touche-la et tu auras\\laffaire à VESPER."
  },
  "RocketHideout_B1F_Text_Grunt3Defeat": {
   "en": "I can't do it!",
@@ -53,7 +53,7 @@
  },
  "RocketHideout_B1F_Text_Grunt4PostBattle": {
   "en": "Okay, I'll talk...\\nThese were ROCKET's bunks. Nobody\\lcleaned them. Nobody dares.\\pTake the elevator to see VESPER.\\nBut the LIFT KEY went missing.\\lAsk the guards on the lower floors.",
-  "fr": "D'accord, je parle… C'étaient les\\ncouchettes de ROCKET. Personne ne\\lles a nettoyées. Personne n'ose.\\pPrends l'ascenseur pour voir\\nVESPER. Mais la CLÉ DE L'ASCENSEUR\\la disparu. Demande aux gardes des\\nétages inférieurs."
+  "fr": "D'accord, je parle… C'étaient les\\ncouchettes de ROCKET. Personne ne\\lles a nettoyées. Personne n'ose.\\pPrends l'ascenseur pour voir\\nVESPER. Mais la CLÉ DE L'ASCENSEUR\\la disparu. Demande aux gardes des\\létages inférieurs."
  },
  "RocketHideout_B1F_Text_Grunt5Defeat": {
   "en": "Why…?",

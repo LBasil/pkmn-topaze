@@ -13,7 +13,7 @@
  },
  "FuchsiaCity_House1_Text_WomanAsk": {
   "en": "The WARDEN is so old and so tired.\\nI make him soup but he needs\\lmore than soup.\\pTwo SUPER POTIONS for his old\\nPOKéMON would do wonders.",
-  "fr": "Le GARDIEN est si vieux et si\\nfatigué. Je lui fais de la soupe\\lmais il lui faut plus que de la\\nsoupe.\\pDeux SUPER POTIONS pour ses vieux\\nPOKéMON feraient des merveilles."
+  "fr": "Le GARDIEN est si vieux et si\\nfatigué. Je lui fais de la soupe\\lmais il lui faut plus que de la\\lsoupe.\\pDeux SUPER POTIONS pour ses vieux\\nPOKéMON feraient des merveilles."
  },
  "FuchsiaCity_House1_Text_WomanGives": {
   "en": "The WARDEN will cry, I know it.\\pHe keeps this under his pillow.\\nPlease, take it as thanks.",

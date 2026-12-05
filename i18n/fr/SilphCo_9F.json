@@ -1,7 +1,7 @@
 {
  "SilphCo_9F_Text_Ally": {
   "en": "N: I can hear their POKéMON.\\nThey are afraid of him.\\pNot of us. Of HIM.\\pStay here a moment, {PLAYER}.\\nSome doors should be opened by\\pthose who can survive behind them.",
-  "fr": "N : J'entends leurs POKéMON. Ils\\nont peur de lui.\\pPas de nous. De LUI.\\pReste ici un moment, {PLAYER}.\\nCertaines portes doivent être\\louvertes par ceux qui peuvent\\nsurvivre derrière."
+  "fr": "N : J'entends leurs POKéMON. Ils\\nont peur de lui.\\pPas de nous. De LUI.\\pReste ici un moment, {PLAYER}.\\nCertaines portes doivent être\\louvertes par ceux qui peuvent\\lsurvivre derrière."
  },
  "SilphCo_9F_Text_DontGiveUp": {
   "en": "Don't give up!",

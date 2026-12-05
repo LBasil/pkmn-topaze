@@ -37,7 +37,7 @@
  },
  "SaffronCity_Text_Clock_Solved": {
   "en": "3:07 stuck, hands spinning\\nbackwards, sand falling up. The\\psame stop, three times. So the\\nclock is not broken. Time is. Take\\pthis, it will help you.",
-  "fr": "3h07 bloquée, aiguilles tournant à\\nl'envers, sable remontant. Le même\\larrêt, trois fois. Donc l'horloge\\nn'est pas cassée. Le temps l'est.\\lPrends ceci, ça t'aidera."
+  "fr": "3h07 bloquée, aiguilles tournant à\\nl'envers, sable remontant. Le même\\larrêt, trois fois. Donc l'horloge\\ln'est pas cassée. Le temps l'est.\\lPrends ceci, ça t'aidera."
  },
  "SaffronCity_Text_CriminalLifeMakesMeFeelAlive": {
   "en": "My life as a criminal makes me feel\\nso alive!",
@@ -57,7 +57,7 @@
  },
  "SaffronCity_Text_FullHealCuresStatus": {
   "en": "TRAINER TIPS\\pFULL HEAL cures all ailments like\\nburns, paralysis, poisoning,\\lfreezing, and sleep.\\pIt costs a bit more, but it's more\\nconvenient than buying other items.",
-  "fr": "CONSEILS AUX DRESSEURS\\pLe TOUT-SOIN guérit tous les maux\\ncomme les brûlures, la paralysie,\\ll'empoisonnement, le gel et le\\nsommeil.\\pIl coûte un peu plus, mais il est\\nplus pratique que d'acheter\\ld'autres objets."
+  "fr": "CONSEILS AUX DRESSEURS\\pLe TOUT-SOIN guérit tous les maux\\ncomme les brûlures, la paralysie,\\ll'empoisonnement, le gel et le\\lsommeil.\\pIl coûte un peu plus, mais il est\\nplus pratique que d'acheter\\ld'autres objets."
  },
  "SaffronCity_Text_GreatBallImprovedCatchRate": {
   "en": "TRAINER TIPS\\pThe new GREAT BALL offers improved\\ncatching rates.\\pTry it on those hard-to-catch\\nPOKéMON.",
@@ -125,7 +125,7 @@
  },
  "SaffronCity_Text_ProcheViolette_Intro": {
   "en": "I knew you would come, {PLAYER}. I\\nsaw it. Now let us see if you can\\psee my moves.",
-  "fr": "Je savais que tu viendrais,\\n{PLAYER}. Je l'ai vu. Voyons\\lmaintenant si tu peux voir mes\\ncoups."
+  "fr": "Je savais que tu viendrais,\\n{PLAYER}. Je l'ai vu. Voyons\\lmaintenant si tu peux voir mes\\lcoups."
  },
  "SaffronCity_Text_ProcheViolette_NoRoom": {
   "en": "Your BAG is full. Make some room\\nfirst, then talk to me again.",

@@ -121,7 +121,7 @@
  },
  "CeladonCity_Text_RefAsk": {
   "en": "GWEN: My LAPRAS hasn't spoken in days.\\nShe misses the sea. Three\\lLEMONADES might cheer her up.",
-  "fr": "GWEN : Mon LOKHLASS a pas dit un\\nmot depuis des jours. La mer lui\\nmanque. Trois LIMONADES lui\\nremonteraient le moral !"
+  "fr": "GWEN : Mon LOKHLASS a pas dit un\\nmot depuis des jours. La mer lui\\lmanque. Trois LIMONADES lui\\lremonteraient le moral !"
  },
  "CeladonCity_Text_RefDone": {
   "en": "GWEN: Thank you again. The REFUGE\\nis safer because of you.",
@@ -153,7 +153,7 @@
  },
  "CeladonCity_Text_SomeoneStoleSilphScope": {
   "en": "Oh, what am I to do...\\pMy late husband used to run that\\nGAME CORNER, long ago.\\pTEAM ROCKET paid him to keep quiet\\nabout the basement. Now ONYBRIS\\lpays the same price.\\pSame masks, new name. Awful.",
-  "fr": "Oh là là, qu'est-ce que je vais\\nfaire…\\pMon défunt mari tenait ce CASINO,\\nil y a longtemps.\\pLa TEAM ROCKET le payait pour\\nqu'il se taise sur le sous-sol.\\nMaintenant, c'est ONYBRIS qui paie.\\pMêmes masques, nouveau nom.\\nC'est terrible !"
+  "fr": "Oh là là, qu'est-ce que je vais\\nfaire…\\pMon défunt mari tenait ce CASINO,\\nil y a longtemps.\\pLa TEAM ROCKET le payait pour\\nqu'il se taise sur le sous-sol.\\lMaintenant, c'est ONYBRIS qui paie.\\pMêmes masques, nouveau nom.\\nC'est terrible !"
  },
  "CeladonCity_Text_TQ_Ask": {
   "en": "I need an ELIXIR for my spa day. Do\\nyou have one?",

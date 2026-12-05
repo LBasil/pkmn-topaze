@@ -76,7 +76,7 @@
   "fr": "Hein ?\\pJe viens d'arriver, mon pote.\\pC'est quoi, cette attitude\\nhostile ? C'est vachement froid de\\lta part !"
  },
  "ThreeIsland_Text_Lord1": {
-  "en": "SIDNEY: Hah! I traveled the whole\\nworld to find someone worth\\lfighting. Looks like the world came\\nto me!",
+  "en": "SIDNEY: Hah! I traveled the whole\\nworld to find someone worth\\lfighting. Looks like the world came\\lto me!",
   "fr": "SIDNEY : Hah ! J'ai parcouru le\\nmonde pour trouver quelqu'un qui\\lvaille un combat.\\pOn dirait que le monde est venu à\\nmoi !"
  },
  "ThreeIsland_Text_Lord2": {
@@ -93,7 +93,7 @@
  },
  "ThreeIsland_Text_LordEarly": {
   "en": "SIDNEY: Not yet. The old LEAGUE\\nand the MASTERS must fall first.\\lFLORA will tell you the way.",
-  "fr": "SIDNEY : Pas encore. L'ancienne\\nLIGUE et les MAÎTRES doivent\\ld'abord tomber. FLORA te dira le\\nchemin."
+  "fr": "SIDNEY : Pas encore. L'ancienne\\nLIGUE et les MAÎTRES doivent\\ld'abord tomber. FLORA te dira le\\lchemin."
  },
  "ThreeIsland_Text_LordIdle": {
   "en": "SIDNEY: The islands are quiet. I look\\nafter them, as I always have.",

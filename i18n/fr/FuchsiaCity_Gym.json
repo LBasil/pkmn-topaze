@@ -49,7 +49,7 @@
  },
  "FuchsiaCity_Gym_Text_KirkPostBattle": {
   "en": "Even though I've lost, I will keep\\ntraining according to the teachings\\lof ACHLYS, my ninja master.",
-  "fr": "Même si j'ai perdu, je continuerai\\nà m'entraîner selon les\\lenseignements d'ACHLYS, mon maître\\nninja."
+  "fr": "Même si j'ai perdu, je continuerai\\nà m'entraîner selon les\\lenseignements d'ACHLYS, mon maître\\lninja."
  },
  "FuchsiaCity_Gym_Text_KogaDefeat": {
   "en": "Hm. You cleaned the toxin out of\\nyour own team. Impressive.\\pHere. Take the AMETHYST BADGE.",
@@ -65,7 +65,7 @@
  },
  "FuchsiaCity_Gym_Text_KogaIntro": {
   "en": "Welcome to AMETHIOLITE GYM. I am\\nACHLYS.\\pVenom is not cruelty. It is\\npatience. A little, then a little\\pmore, and the fight is already\\nwon.\\pMy POKéMON are POISON-types, like\\nthe violet mist of this town. Do\\pyou have the nerve to breathe it?\\pLet us begin!",
-  "fr": "Bienvenue à l'ARÈNE D'AMETHIOLITE.\\nJe suis ACHLYS.\\pLe venin n'est pas de la cruauté.\\nC'est de la patience. Un peu, puis\\lun peu plus, et le combat est déjà\\ngagné.\\pMes POKéMON sont de type POISON,\\ncomme la brume violette de cette\\lville.\\pAs-tu le cran de la respirer ?\\pCommençons !"
+  "fr": "Bienvenue à l'ARÈNE D'AMETHIOLITE.\\nJe suis ACHLYS.\\pLe venin n'est pas de la cruauté.\\nC'est de la patience. Un peu, puis\\lun peu plus, et le combat est déjà\\lgagné.\\pMes POKéMON sont de type POISON,\\ncomme la brume violette de cette\\lville.\\pAs-tu le cran de la respirer ?\\pCommençons !"
  },
  "FuchsiaCity_Gym_Text_KogaPostBattle": {
   "en": "The AURA twisted us all... but\\npoison stayed poison. Some things\\phold.\\pYou are ready for HEMATOWN. Its\\nLEADER hides in the dark. Keep\\pyour eyes sharp.",
@@ -73,7 +73,7 @@
  },
  "FuchsiaCity_Gym_Text_KogaRebel1": {
   "en": "ACHLYS: My poison once served the\\nshadows. Now I serve the question:\\lshould one trainer rule it all?",
-  "fr": "ACHLYS : Mon poison a jadis servi\\nles ombres. Maintenant je sers la\\lquestion : un seul dresseur doit-il\\ntout régner ?"
+  "fr": "ACHLYS : Mon poison a jadis servi\\nles ombres. Maintenant je sers la\\lquestion : un seul dresseur doit-il\\ltout régner ?"
  },
  "FuchsiaCity_Gym_Text_KogaRebel2": {
   "en": "A cure...\\nyou found it.",
@@ -90,6 +90,10 @@
  "FuchsiaCity_Gym_Text_KogaVisit2": {
   "en": "ACHLYS: No balls. Even a ninja can\\nrest. Take these potions.",
   "fr": "ACHLYS : Pas de balls. Même un\\nninja peut se reposer. Prends ces\\lpotions."
+ },
+ "FuchsiaCity_Gym_Text_KogaVisit3": {
+  "en": "ACHLYS: Six legends. A ninja would\\nhave hidden them. Use these wisely.",
+  "fr": "ACHLYS : Six légendes. Un ninja les\\naurait cachées. Utilise-les avec\\lsagesse."
  },
  "FuchsiaCity_Gym_Text_MakeSpaceForThis": {
   "en": "Make space for this, child!",
@@ -134,9 +138,5 @@
  "FuchsiaCity_Gym_Text_ShawnPostBattle": {
   "en": "Where there is light, there is\\nshadow!\\pLight and shadow!\\nWhich do you choose?",
   "fr": "Là où il y a de la lumière, il y a\\nde l'ombre !\\pLumière et ombre !\\nQue choisis-tu ?"
- },
- "FuchsiaCity_Gym_Text_KogaVisit3": {
-  "en": "ACHLYS: Six legends. A ninja would\\nhave hidden them. Use these wisely.",
-  "fr": "ACHLYS : Six légendes. Un ninja les\\naurait cachées. Utilise-les avec\\lsagesse."
  }
 }

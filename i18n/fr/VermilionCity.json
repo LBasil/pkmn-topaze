@@ -37,11 +37,11 @@
  },
  "VermilionCity_Text_FerryHint": {
   "en": "From the dock, a SAILOR is waving\\nat you. He seems to have something\\pfor you. He can also take you to\\nthe SEVII ISLANDS by ferry.",
-  "fr": "Depuis le port, un MARIN te fait\\nsigne. Il semble avoir quelque\\lchose pour toi. Il peut aussi\\nt'emmener aux ÎLES SEVII en ferry."
+  "fr": "Depuis le port, un MARIN te fait\\nsigne. Il semble avoir quelque\\lchose pour toi. Il peut aussi\\lt'emmener aux ÎLES SEVII en ferry."
  },
  "VermilionCity_Text_FerryTicketsIntro": {
   "en": "The champion! Word travels fast\\non the docks.\\pTwo old tickets turned up in the\\nlost-and-found, one for a rock in\\lthe sea and one for an island that\\lno chart shows.\\pThey are yours. Please take them.",
-  "fr": "Le champion ! Les nouvelles vont\\nvite dans le port.\\pDeux vieux tickets sont apparus aux\\nobjets trouvés, un pour un rocher\\len mer et un pour une île qu'aucune\\ncarte montre.\\pIls sont à toi. Prends-les, s'il te\\nplaît."
+  "fr": "Le champion ! Les nouvelles vont\\nvite dans le port.\\pDeux vieux tickets sont apparus aux\\nobjets trouvés, un pour un rocher\\len mer et un pour une île qu'aucune\\lcarte montre.\\pIls sont à toi. Prends-les, s'il te\\nplaît."
  },
  "VermilionCity_Text_FerryTicketsNoRoom": {
   "en": "Your BAG is full. Make some room\\nfirst and talk to me again!",

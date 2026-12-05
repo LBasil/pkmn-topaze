@@ -29,11 +29,11 @@
  },
  "IndigoPlateau_PokemonCenter_1F_Text_Brief5": {
   "en": "BRICE: Look at it from his side.\\nHe cannot wish unless he holds the\\lstar. And the star will not wake\\lfor him.\\pIt asks the CHAMPION first. A wish\\nin your hands is still a wish in\\lyour hands.",
-  "fr": "BRICE : Regarde de son point de\\nvue. Il peut pas faire de vœu\\lsans l'étoile. Et l'étoile\\ns'éveillera pas pour lui.\\pElle interroge d'abord le CHAMPION.\\nUn vœu entre tes mains reste entre\\ltes mains."
+  "fr": "BRICE : Regarde de son point de\\nvue. Il peut pas faire de vœu\\lsans l'étoile. Et l'étoile\\ls'éveillera pas pour lui.\\pElle interroge d'abord le CHAMPION.\\nUn vœu entre tes mains reste entre\\ltes mains."
  },
  "IndigoPlateau_PokemonCenter_1F_Text_Brief6": {
   "en": "BRICE: He can only take it by\\nbeating you. In a place you chose,\\lwith a team you built, in front of\\lall of us.",
-  "fr": "BRICE : Il peut le prendre qu'en\\nte battant. Dans un lieu que t'as\\lchoisi, avec une équipe que t'as\\nbâtie, devant nous tous."
+  "fr": "BRICE : Il peut le prendre qu'en\\nte battant. Dans un lieu que t'as\\lchoisi, avec une équipe que t'as\\lbâtie, devant nous tous."
  },
  "IndigoPlateau_PokemonCenter_1F_Text_Brief7": {
   "en": "FLORA: He thinks he is lighting his\\nway with you. Lamps can burn,\\l{PLAYER}.\\pMake him regret picking this one.\\pMISTY: We will be in the stands.\\nAll of us. Go and win.",
@@ -77,7 +77,7 @@
  },
  "IndigoPlateau_PokemonCenter_1F_Text_MistyBefore": {
   "en": "MISTY: Oh, it is you!\\pI heard whispers in the stands.\\nThe winner of this tournament\\pgets to meet JIRACHI. A wish for\\nwhoever stands at the top.\\pONYBRIS would not miss that.\\nWatch your back out there!",
-  "fr": "ONDINE : Oh, c'est toi !\\pJ'ai entendu des murmures dans les\\ngradins. Le vainqueur de ce tournoi\\lrencontre JIRACHI. Un vœu pour\\ncelui qui est au sommet.\\pONYBRIS ne le manquerait pas. Fais\\nattention à tes arrières !"
+  "fr": "ONDINE : Oh, c'est toi !\\pJ'ai entendu des murmures dans les\\ngradins. Le vainqueur de ce tournoi\\lrencontre JIRACHI. Un vœu pour\\lcelui qui est au sommet.\\pONYBRIS ne le manquerait pas. Fais\\nattention à tes arrières !"
  },
  "IndigoPlateau_PokemonCenter_1F_Text_RebelDefeat": {
   "en": "REBEL: Hmph. Even so, we kneel...\\nto nobody. We just lost.",
@@ -93,7 +93,7 @@
  },
  "IndigoPlateau_PokemonCenter_1F_Text_RebelsDone": {
   "en": "FLORA: The REBELS keep their gyms\\nand their pride. Peace holds.\\pThe THRONE MARKET is open to you,\\nCHAMPION of all.\\pOne more thing. Three TITANS woke\\nwhen the throne was settled: one\\lin the RUBY PATH under MT. EMBER,\\lone in the SEAFOAM depths, one on\\lthe PLATEAU itself. Go meet them.",
-  "fr": "FLORA : Les REBELLES gardent leurs\\narènes et leur fierté. La paix\\ltient.\\pLe MARCHÉ DU TRÔNE t'est ouvert,\\nCHAMPION de tous.\\pEncore une chose. Trois TITANS se\\nsont réveillés quand le trône a été\\lréglé : un dans le CHEMIN RUBIS\\nsous le MONT BRAISE, un dans les\\lprofondeurs de SEAFOAM, un sur le\\nPLATEAU lui-même. Va les\\lrencontrer."
+  "fr": "FLORA : Les REBELLES gardent leurs\\narènes et leur fierté. La paix\\ltient.\\pLe MARCHÉ DU TRÔNE t'est ouvert,\\nCHAMPION de tous.\\pEncore une chose. Trois TITANS se\\nsont réveillés quand le trône a été\\lréglé : un dans le CHEMIN RUBIS\\lsous le MONT BRAISE, un dans les\\lprofondeurs de SEAFOAM, un sur le\\lPLATEAU lui-même. Va les\\lrencontrer."
  },
  "IndigoPlateau_PokemonCenter_1F_Text_RebelsFinal": {
   "en": "FLORA: Eight REBELS, four of the\\nold LEAGUE, and the three MASTERS.\\pFifteen duels, and none of them\\nhates you for it.\\pRule wisely, CHAMPION. This is a\\ngift from the whole LEAGUE.",
@@ -101,7 +101,7 @@
  },
  "IndigoPlateau_PokemonCenter_1F_Text_RebelsGyms": {
   "en": "FLORA: Seven REBEL LEADERS wait in\\ntheir own GYMS across the land,\\lthe same seven who tested you.\\pBeat all seven, then come back.",
-  "fr": "FLORA : Sept CHAMPIONS REBELLES\\nattendent dans leurs ARÈNES à\\ltravers le pays, les mêmes sept\\nqui t'ont testé.\\pBats-les tous les sept, puis\\nreviens."
+  "fr": "FLORA : Sept CHAMPIONS REBELLES\\nattendent dans leurs ARÈNES à\\ltravers le pays, les mêmes sept\\lqui t'ont testé.\\pBats-les tous les sept, puis\\nreviens."
  },
  "IndigoPlateau_PokemonCenter_1F_Text_RebelsIntro": {
   "en": "FLORA: The seven REBEL LEADERS have\\nfallen. Now their master, HEPHA,\\lhas come down from the old GYM.\\pFace him here. I will heal your\\nteam before each duel.",
@@ -109,7 +109,7 @@
  },
  "IndigoPlateau_PokemonCenter_1F_Text_RebelsLords": {
   "en": "FLORA: Seven LORDS now guard the\\nSEVII ISLANDS, one on each. Beat\\lthem all, then STEVEN will come.",
-  "fr": "FLORA : Sept SEIGNEURS gardent\\ndésormais les ÎLES SEVII, un sur\\lchaque. Bats-les tous, puis STEVEN\\nviendra."
+  "fr": "FLORA : Sept SEIGNEURS gardent\\ndésormais les ÎLES SEVII, un sur\\lchaque. Bats-les tous, puis STEVEN\\lviendra."
  },
  "IndigoPlateau_PokemonCenter_1F_Text_RebelsMasters": {
   "en": "FLORA: GOLD, SILVER and GIOVANNI.\\nThey trained for this day.",

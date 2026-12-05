@@ -137,7 +137,7 @@ CeladonCity_Gym_Text_ErikaVisit3::
 CeladonCity_Gym_Text_ErikaRebel1::
     .string "GRIM: Ice keeps what it holds,\n"
     .string "CHAMPION. Can you hold six legends\l"
-    .string "without freezing the world around\n"
+    .string "without freezing the world around\l"
     .string "you?$"
 
 CeladonCity_Gym_Text_ErikaRebel2::

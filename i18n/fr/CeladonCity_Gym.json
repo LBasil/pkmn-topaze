@@ -24,7 +24,7 @@
   "fr": "Le froid garde les vieux souvenirs\\nau frais. ONYBRIS… j'ai entendu ce\\pqu'ils demandent au monde.\\pJe comprends le rêve. Je pardonne\\npas la méthode.\\pVa. AMETHIOLITE t'attend."
  },
  "CeladonCity_Gym_Text_ErikaRebel1": {
-  "en": "GRIM: Ice keeps what it holds,\\nCHAMPION. Can you hold six legends\\lwithout freezing the world around\\nyou?",
+  "en": "GRIM: Ice keeps what it holds,\\nCHAMPION. Can you hold six legends\\lwithout freezing the world around\\lyou?",
   "fr": "GRIM : La glace garde ce qu'elle\\ntient, CHAMPION. Tu peux tenir six\\plégendes sans geler le monde autour\\nde toi ?"
  },
  "CeladonCity_Gym_Text_ErikaRebel2": {
@@ -97,7 +97,7 @@
  },
  "CeladonCity_Gym_Text_LoriPostBattle": {
   "en": "I have a blind date coming up.\\nI have to learn to be polite,\\lespecially if I have to battle.",
-  "fr": "J'ai bientôt un rendez-vous à\\nl'aveugle. Je dois apprendre la\\lpolitesse, surtout s'il faut se\\nbattre."
+  "fr": "J'ai bientôt un rendez-vous à\\nl'aveugle. Je dois apprendre la\\lpolitesse, surtout s'il faut se\\lbattre."
  },
  "CeladonCity_Gym_Text_MaryDefeat": {
   "en": "Oh!\\nBeaten!",

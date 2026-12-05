@@ -169,7 +169,7 @@ ThreeIsland_Text_Doduo::
 ThreeIsland_Text_Lord1::
     .string "SIDNEY: Hah! I traveled the whole\n"
     .string "world to find someone worth\l"
-    .string "fighting. Looks like the world came\n"
+    .string "fighting. Looks like the world came\l"
     .string "to me!$"
 
 ThreeIsland_Text_Lord2::

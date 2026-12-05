@@ -9,7 +9,7 @@
  },
  "Route10_PokemonCenter_1F_Text_GiveEverstoneIfCaught20Mons": {
   "en": "Oh… {PLAYER}!\\nI've been looking for you!\\pIt's me, one of the ever-present\\nAIDES to PROF. OAK.\\pIf your POKéDEX has complete data\\non twenty species, I'm supposed to\\lgive you a reward from PROF. OAK.\\pHe entrusted me with this\\nEVERSTONE.\\pSo, {PLAYER}, let me ask you.\\pHave you gathered data on at least\\ntwenty kinds of POKéMON?",
-  "fr": "Oh… {PLAYER} ! Je te cherchais !\\pC'est moi, l'un des ASSISTANTS\\ntoujours présents du PROF. CHEN.\\pSi ton POKéDEX a des données\\ncomplètes sur vingt espèces, je\\ldois te donner une récompense du\\nPROF. CHEN.\\pIl m'a confié cette PIERRE\\nÉTERNITÉ.\\pAlors, {PLAYER}, laisse-moi te\\ndemander.\\pAs-tu rassemblé des données sur au\\nmoins vingt espèces de POKéMON ?"
+  "fr": "Oh… {PLAYER} ! Je te cherchais !\\pC'est moi, l'un des ASSISTANTS\\ntoujours présents du PROF. CHEN.\\pSi ton POKéDEX a des données\\ncomplètes sur vingt espèces, je\\ldois te donner une récompense du\\lPROF. CHEN.\\pIl m'a confié cette PIERRE\\nÉTERNITÉ.\\pAlors, {PLAYER}, laisse-moi te\\ndemander.\\pAs-tu rassemblé des données sur au\\nmoins vingt espèces de POKéMON ?"
  },
  "Route10_PokemonCenter_1F_Text_GreatHereYouGo": {
   "en": "Great! You have caught or owned\\n{STR_VAR_3} kinds of POKéMON!\\pCongratulations!\\nHere you go!",

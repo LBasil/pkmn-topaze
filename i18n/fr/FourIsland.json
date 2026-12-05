@@ -4,7 +4,7 @@
   "fr": "ÎLE 4\\nOù le froid se souvient"
  },
  "FourIsland_Text_Lord1": {
-  "en": "GLACIA: Frozen cities, frozen\\nkings... it happened before. I will\\lsee how your crown holds against\\nice!",
+  "en": "GLACIA: Frozen cities, frozen\\nkings... it happened before. I will\\lsee how your crown holds against\\lice!",
   "fr": "GLACIA : Des villes gelées, des\\nrois gelés… c'est déjà arrivé.\\pVoyons comment ta couronne tient\\nface à la glace !"
  },
  "FourIsland_Text_Lord2": {
@@ -21,7 +21,7 @@
  },
  "FourIsland_Text_LordEarly": {
   "en": "GLACIA: Not yet. The old LEAGUE\\nand the MASTERS must fall first.\\lFLORA will tell you the way.",
-  "fr": "GLACIA : Pas encore. L'ancienne\\nLIGUE et les MAÎTRES doivent\\ld'abord tomber. FLORA te montrera\\nle chemin."
+  "fr": "GLACIA : Pas encore. L'ancienne\\nLIGUE et les MAÎTRES doivent\\ld'abord tomber. FLORA te montrera\\lle chemin."
  },
  "FourIsland_Text_LordIdle": {
   "en": "GLACIA: The islands are quiet. I look\\nafter them, as I always have.",
@@ -77,7 +77,7 @@
  },
  "FourIsland_Text_RefAsk": {
   "en": "MAYA: A strange fish lives in a cold\\npond. It is ill and nobody can\\lsee it. Three ICE HEALS, please.",
-  "fr": "MAYA : Un étrange poisson vit dans\\nun étang froid. Il est malade et\\lpersonne ne le voit. Trois\\nANTI-GEL, s'il te plaît."
+  "fr": "MAYA : Un étrange poisson vit dans\\nun étang froid. Il est malade et\\lpersonne ne le voit. Trois\\lANTI-GEL, s'il te plaît."
  },
  "FourIsland_Text_RefDone": {
   "en": "MAYA: Thank you again. The REFUGE\\nis safer because of you.",

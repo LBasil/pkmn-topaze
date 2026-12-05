@@ -11,7 +11,7 @@
 // Topaze: optional level cap (OPTION menu: OFF / LIGHT / MEDIUM / HARD).
 // Base cap = level of the next gym leader's ace, by number of badges; LIGHT/MEDIUM add a margin.
 // Once the game is cleared (Hall of Fame) the cap is lifted.
-static const u8 sBaseCapByBadges[9] = {16, 22, 29, 35, 40, 45, 50, 55, 71};
+static const u8 sBaseCapByBadges[9] = {16, 22, 29, 38, 44, 53, 56, 60, 72}; // = as du prochain champion (05/12), puis le boss de la Ligue
 static const u8 sCapMargin[4] = {0, 8, 4, 0}; // index = mode (0 OFF unused, 1 LIGHT, 2 MEDIUM, 3 HARD)
 
 u8 TopazeGetLevelCap(void)

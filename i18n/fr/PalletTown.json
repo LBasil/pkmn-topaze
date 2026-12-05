@@ -5,7 +5,7 @@
  },
  "PalletTown_Text_AmbBoyB": {
   "en": "No school today, because of the\\nrobbery. But teacher still gives the\\lTYPE MEMO to trainers who ask.",
-  "fr": "Pas d'école aujourd'hui, à cause du\\ncambriolage. Mais la maîtresse\\ldonne toujours le MÉMO DES TYPES\\naux dresseurs qui le demandent."
+  "fr": "Pas d'école aujourd'hui, à cause du\\ncambriolage. Mais la maîtresse\\ldonne toujours le MÉMO DES TYPES\\laux dresseurs qui le demandent."
  },
  "PalletTown_Text_AmbGardenerA": {
   "en": "These berries are for ranch animals.\\nNot for picking, sorry!\\pThe pens are east, beyond the trees.",
@@ -61,7 +61,7 @@
  },
  "PalletTown_Text_Archive_Ask": {
   "en": "I keep a record of every ECHO that\\nwashed ashore. Seven fragments,\\pseven stories. Close them all and\\nthe archive is complete.",
-  "fr": "Je tiens un registre de chaque ÉCHO\\néchoué sur le rivage. Sept\\lfragments, sept histoires.\\nFerme-les tous et l'archive est\\lcomplète."
+  "fr": "Je tiens un registre de chaque ÉCHO\\néchoué sur le rivage. Sept\\lfragments, sept histoires.\\lFerme-les tous et l'archive est\\lcomplète."
  },
  "PalletTown_Text_Archive_Done": {
   "en": "The archive is complete. Thank you\\nfor writing its last pages.",
@@ -93,11 +93,11 @@
  },
  "PalletTown_Text_FatManA": {
   "en": "Technology is incredible!\\nYou can now store and recall items\\land POKéMON as data via PC.",
-  "fr": "La technologie est incroyable ! Tu\\npeux maintenant stocker et rappeler\\ldes objets et POKéMON comme données\\nvia PC."
+  "fr": "La technologie est incroyable ! Tu\\npeux maintenant stocker et rappeler\\ldes objets et POKéMON comme données\\lvia PC."
  },
  "PalletTown_Text_FatManB": {
   "en": "Did you hear? Robbers hit the school\\nand the LAB! They even copied files\\lfrom the PC network.\\pDon't leave anything precious in the\\nPC today.",
-  "fr": "T'as entendu ? Des voleurs ont\\nfrappé l'école et le LABO ! Ils ont\\lmême copié des fichiers du réseau\\nde PC.\\pNe laisse rien de précieux dans le\\nPC aujourd'hui."
+  "fr": "T'as entendu ? Des voleurs ont\\nfrappé l'école et le LABO ! Ils ont\\lmême copié des fichiers du réseau\\lde PC.\\pNe laisse rien de précieux dans le\\nPC aujourd'hui."
  },
  "PalletTown_Text_MineHint": {
   "en": "A rumble comes from the old mine\\nnorth of town. Its gate is open.\\pWhatever the AURA left down there,\\nit is waiting at the bottom.\\p(Then follow MEW to APATIA's dock,\\nand talk to the sailor.)",
@@ -149,7 +149,7 @@
  },
  "PalletTown_Text_ProcheAdrian_Gather": {
   "en": "{PLAYER}. THOMAS, LOLA, JORDAN,\\nVIOLETTE, EDOUARD, EMMA... they all\\ptold me about you. GAUTHIER, CHLOE,\\nVINCENT, THIBAULT, NATHAN, DYLAN\\ptoo. We were all waiting here, in\\nour own time. You came for each of\\pus.",
-  "fr": "{PLAYER}. THOMAS, LOLA, JORDAN,\\nVIOLETTE, EDOUARD, EMMA… tous m'ont\\lparlé de toi. GAUTHIER, CHLOE,\\nVINCENT, THIBAULT, NATHAN, DYLAN\\laussi. On attendait tous ici, dans\\nnotre propre temps. Tu viens pour\\lchacun de nous."
+  "fr": "{PLAYER}. THOMAS, LOLA, JORDAN,\\nVIOLETTE, EDOUARD, EMMA… tous m'ont\\lparlé de toi. GAUTHIER, CHLOE,\\lVINCENT, THIBAULT, NATHAN, DYLAN\\laussi. On attendait tous ici, dans\\lnotre propre temps. Tu viens pour\\lchacun de nous."
  },
  "PalletTown_Text_ProcheAdrian_Intro": {
   "en": "{PLAYER}. You met all of them. So\\nnow it is my turn. Let us see the\\psky together.",
@@ -208,8 +208,8 @@
   "fr": "CHEN : Lequel ?\\nVite, vite !"
  },
  "PalletTown_Text_RanchOakIntro": {
-  "en": "OAK: Good, we're all here.\\pTen years ago the AURA changed every\\nPOKéMON. Lately my trackers have been\\lrestless, as if they felt something.\\pThat is why I brought three POKé\\nBALLS with me today. {PLAYER}, {RIVAL},\\lyou have both waited long\\nenough, and--",
-  "fr": "CHEN : Bien, on est tous là.\\pIl y a dix ans l'AURA a changé tous\\nles POKéMON. Dernièrement mes\\ltraqueurs sont agités, comme s'ils\\nsentaient quelque chose.\\pC'est pourquoi j'ai apporté trois\\nPOKé BALLS aujourd'hui. {PLAYER},\\p{RIVAL}, vous avez assez attendu\\ntous les deux, et--"
+  "en": "OAK: Good, we're all here.\\pTen years ago the AURA changed every\\nPOKéMON. Lately my trackers have been\\lrestless, as if they felt something.\\pThat is why I brought three POKé\\nBALLS with me today. {PLAYER}, {RIVAL},\\lyou have both waited long\\lenough, and--",
+  "fr": "CHEN : Bien, on est tous là.\\pIl y a dix ans l'AURA a changé tous\\nles POKéMON. Dernièrement mes\\ltraqueurs sont agités, comme s'ils\\lsentaient quelque chose.\\pC'est pourquoi j'ai apporté trois\\nPOKé BALLS aujourd'hui. {PLAYER},\\p{RIVAL}, vous avez assez attendu\\ntous les deux, et--"
  },
  "PalletTown_Text_RanchOakPanic": {
   "en": "OAK: Oh no, oh no, oh no!\\nWhat do we do?!\\pThere is no time to be polite!\\n{PLAYER}, take one of these, quick!",
@@ -240,7 +240,7 @@
   "fr": "AYA : Prends-en bien soin. Le\\nprochain poste du REFUGE t'attend."
  },
  "PalletTown_Text_RefAsk": {
-  "en": "AYA: I run the first REFUGE post. Our\\nfirst rule: nobody goes hungry.\\lPOKéMON hurt in the wild have\\nnowhere to go but here.\\pI need five POTIONS for the new\\narrivals. Can you spare them?",
+  "en": "AYA: I run the first REFUGE post. Our\\nfirst rule: nobody goes hungry.\\lPOKéMON hurt in the wild have\\lnowhere to go but here.\\pI need five POTIONS for the new\\narrivals. Can you spare them?",
   "fr": "AYA : Je tiens le premier poste du\\nREFUGE. Notre première règle :\\ppersonne n'a faim. Les POKéMON\\nblessés dans la nature n'ont nulle\\lpart où aller sauf ici.\\pJ'ai besoin de cinq POTIONS pour\\nles nouveaux arrivants. Tu peux les\\lcéder ?"
  },
  "PalletTown_Text_RefDone": {

@@ -58,7 +58,7 @@ FourIsland_Text_LoreleisHouse::
 FourIsland_Text_Lord1::
     .string "GLACIA: Frozen cities, frozen\n"
     .string "kings... it happened before. I will\l"
-    .string "see how your crown holds against\n"
+    .string "see how your crown holds against\l"
     .string "ice!$"
 
 FourIsland_Text_Lord2::

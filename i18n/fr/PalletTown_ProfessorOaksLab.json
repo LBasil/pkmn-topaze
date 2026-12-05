@@ -37,7 +37,7 @@
  },
  "PalletTown_ProfessorOaksLab_Text_OakAfterRaid": {
   "en": "OAK: {PLAYER}! {RIVAL}! Both of you\\nin one piece. Good.\\pThey got into my LAB too. Nothing\\nwas broken, but every file on gems,\\lAURA and JIRACHI was copied.\\pWhoever leads them is looking for\\nsomething, and I can't chase it\\lalone. That is why I need you two.",
-  "fr": "CHEN : {PLAYER} ! {RIVAL} ! Vous\\nêtes entiers tous les deux. Bien.\\pIls sont aussi entrés dans mon\\nLABO. Rien n'a été cassé, mais tous\\lles fichiers sur les gemmes, l'AURA\\net JIRACHI ont été copiés.\\pCelui qui les dirige cherche\\nquelque chose, et je peux pas le\\lpoursuivre seul. C'est pourquoi\\nj'ai besoin de vous deux."
+  "fr": "CHEN : {PLAYER} ! {RIVAL} ! Vous\\nêtes entiers tous les deux. Bien.\\pIls sont aussi entrés dans mon\\nLABO. Rien n'a été cassé, mais tous\\lles fichiers sur les gemmes, l'AURA\\let JIRACHI ont été copiés.\\pCelui qui les dirige cherche\\nquelque chose, et je peux pas le\\lpoursuivre seul. C'est pourquoi\\lj'ai besoin de vous deux."
  },
  "PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow": {
   "en": "OAK: {PLAYER}, raise your young\\nPOKéMON by making it battle.\\pIt has to battle for it to grow.",
@@ -53,7 +53,7 @@
  },
  "PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese": {
   "en": "OAK: You can't get detailed data\\non POKéMON by just seeing them.\\pYou must catch them to obtain\\ncomplete data.\\pSo, here are some tools for\\ncatching wild POKéMON.",
-  "fr": "CHEN : On peut pas obtenir de\\ndonnées détaillées sur les POKéMON\\nen les voyant.\\pIl faut les capturer pour obtenir\\ndes données complètes.\\pAlors, voilà quelques outils pour\\ncapturer des POKéMON sauvages."
+  "fr": "CHEN : On peut pas obtenir de\\ndonnées détaillées sur les POKéMON\\len les voyant.\\pIl faut les capturer pour obtenir\\ndes données complètes.\\pAlors, voilà quelques outils pour\\ncapturer des POKéMON sauvages."
  },
  "PalletTown_ProfessorOaksLab_Text_OakChoosingBulbasaur": {
   "en": "I see! BULBASAUR is your choice.\\nIt's very easy to raise.\\pSo, {PLAYER}, you want to go with\\nthe GRASS POKéMON BULBASAUR?",
@@ -129,7 +129,7 @@
  },
  "PalletTown_ProfessorOaksLab_Text_OakReturn2": {
   "en": "OAK: Four BADGES! I hear that each\\ntown you visit keeps a gem, and that\\lsomeone is collecting them.\\pTEAM ONYBRIS believes they can tear\\nPOKéMON away from people for good.\\pTheir leader fights the AURA with\\nevery step. Be careful, {PLAYER}.",
-  "fr": "CHEN : Quatre BADGES ! J'ai entendu\\nque chaque ville que tu visites\\lgarde une gemme, et que quelqu'un\\nles collectionne.\\pLa TEAM ONYBRIS croit pouvoir\\narracher les POKéMON aux gens pour\\lde bon.\\pLeur chef combat l'AURA à chaque\\npas. Fais attention, {PLAYER}."
+  "fr": "CHEN : Quatre BADGES ! J'ai entendu\\nque chaque ville que tu visites\\lgarde une gemme, et que quelqu'un\\lles collectionne.\\pLa TEAM ONYBRIS croit pouvoir\\narracher les POKéMON aux gens pour\\lde bon.\\pLeur chef combat l'AURA à chaque\\npas. Fais attention, {PLAYER}."
  },
  "PalletTown_ProfessorOaksLab_Text_OakSightingsOfRareMons": {
   "en": "Recently, there have been sightings\\nof many rare POKéMON species.\\pI'm talking about POKéMON that\\nhave never been seen in KANTO.\\pI would love to go see things for\\nmyself, but I'm much too old.\\pSince I can't do it, {PLAYER}, I'd\\nlike you to go in my place.",

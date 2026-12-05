@@ -37,7 +37,7 @@
  },
  "VermilionCity_Gym_Text_GymGuyAdvice": {
   "en": "Yo, champ!\\pHERA uses DRAGON and FAIRY\\nPOKéMON. ICE hurts her DRAGONS,\\pand POISON or STEEL hurt her\\nFAIRIES.\\pBut DRAGON moves do nothing to\\nFAIRY POKéMON, and FAIRY moves\\pbeat DRAGONS.",
-  "fr": "Yo !\\pHERA utilise des POKéMON DRAGON et\\nFÉE. GLACE blesse ses DRAGONS, et\\lPOISON ou ACIER blessent ses FÉES.\\pMais les capacités DRAGON ont\\naucun effet sur les POKéMON FÉE, et\\lles capacités FÉE battent les\\nDRAGONS."
+  "fr": "Yo !\\pHERA utilise des POKéMON DRAGON et\\nFÉE. GLACE blesse ses DRAGONS, et\\lPOISON ou ACIER blessent ses FÉES.\\pMais les capacités DRAGON ont\\naucun effet sur les POKéMON FÉE, et\\lles capacités FÉE battent les\\lDRAGONS."
  },
  "VermilionCity_Gym_Text_GymGuyPostVictory": {
   "en": "Whew!\\nThat match was windswept!",
@@ -57,11 +57,11 @@
  },
  "VermilionCity_Gym_Text_LtSurgeIntro": {
   "en": "I am HERA, LEADER of APATIA GYM,\\nup here where the air is thin.\\pThey say a FAIRY QUEEN once ruled\\nthese peaks, and that dragons\\pbowed to her. My DRAGON and FAIRY\\nPOKéMON keep the tale alive.\\pShow me you can handle the\\naltitude. Hit me with everything\\pyou've got!",
-  "fr": "Je suis HERA, CHAMPIONNE de\\nl'ARÈNE d'APATIA, ici-haut où l'air\\lest mince.\\pOn dit qu'une REINE DES FÉES\\nrégnait jadis sur ces cimes, et que\\lles dragons s'inclinaient devant\\nelle. Mes POKéMON DRAGON et FÉE\\lfont vivre la légende.\\pMontre-moi que tu supportes\\nl'altitude. Frappe-moi avec tout ce\\lque t'as !"
+  "fr": "Je suis HERA, CHAMPIONNE de\\nl'ARÈNE d'APATIA, ici-haut où l'air\\lest mince.\\pOn dit qu'une REINE DES FÉES\\nrégnait jadis sur ces cimes, et que\\lles dragons s'inclinaient devant\\lelle. Mes POKéMON DRAGON et FÉE\\lfont vivre la légende.\\pMontre-moi que tu supportes\\nl'altitude. Frappe-moi avec tout ce\\lque t'as !"
  },
  "VermilionCity_Gym_Text_LtSurgePostBattle": {
   "en": "The CAPTAIN called me: you saved\\nmy APATITE from those thieves.\\pTake my badge as thanks. Now keep\\nclimbing, kid. Cut the tree east\\lof TOURMALIA: ROCK TUNNEL leads\\lto SPINELLIA.",
-  "fr": "Le CAPITAINE m'a appelée : t'as\\nsauvé mon APATITE de ces voleurs.\\pPrends mon badge en remerciement.\\nMaintenant continue de grimper.\\lCoupe l'arbre à l'est de\\nTOURMALIA : le TUNNEL ROCHE mène à\\lSPINELLIA."
+  "fr": "Le CAPITAINE m'a appelée : t'as\\nsauvé mon APATITE de ces voleurs.\\pPrends mon badge en remerciement.\\nMaintenant continue de grimper.\\lCoupe l'arbre à l'est de\\lTOURMALIA : le TUNNEL ROCHE mène à\\lSPINELLIA."
  },
  "VermilionCity_Gym_Text_LtSurgeRebel1": {
   "en": "HERA: I fly where the wind says. And\\nthe wind says you rule everything\\lnow.\\pI will test that wind myself!",

@@ -21,7 +21,7 @@
  },
  "CeruleanCity_House3_Text_QuestAsk": {
   "en": "I'm a retired TRAINER.\\pShow me a POKéMON at level 45\\nor higher and I'll give you my\\lLINK CABLE.",
-  "fr": "Je suis une DRESSEUSE à la\\nretraite.\\pMontre-moi un POKéMON de niveau\\n45 ou plus et je te donne mon\\nCÂBLE LINK."
+  "fr": "Je suis une DRESSEUSE à la\\nretraite.\\pMontre-moi un POKéMON de niveau\\n45 ou plus et je te donne mon\\lCÂBLE LINK."
  },
  "CeruleanCity_House3_Text_QuestDone": {
   "en": "Does the LINK CABLE work well?",

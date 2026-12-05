@@ -49,7 +49,7 @@
  },
  "CinnabarIsland_Text_Mayor": {
   "en": "MAYOR: Welcome to CHRONDROLIA!\\pThieves? Stones? We heard the\\nrumors. None of it came here.\\pThere is no precious stone on this\\nisland. The TOPAZ is only a name.\\pRelax, trainer. Visit the GYM,\\nenjoy the lights.",
-  "fr": "MAIRE : Bienvenue à CHRONDROLIA !\\pDes voleurs ? Des pierres ? On a\\nentendu les rumeurs. Rien n'est\\nvenu ici.\\pIl y a aucune pierre précieuse\\nsur cette île. La TOPAZE est\\njuste un nom.\\pDétends-toi. Visite l'ARÈNE,\\nprofite des lumières."
+  "fr": "MAIRE : Bienvenue à CHRONDROLIA !\\pDes voleurs ? Des pierres ? On a\\nentendu les rumeurs. Rien n'est\\lvenu ici.\\pIl y a aucune pierre précieuse\\nsur cette île. La TOPAZE est\\ljuste un nom.\\pDétends-toi. Visite l'ARÈNE,\\nprofite des lumières."
  },
  "CinnabarIsland_Text_MayorReveal1": {
   "en": "MAYOR: A fine badge, trainer.\\nWell done.\\pONYBRIS needed one honest hand to\\nopen the old vault under the PLANT.",
@@ -61,7 +61,7 @@
  },
  "CinnabarIsland_Text_MayorReveal3": {
   "en": "Do not take it personally. The\\nMASTER pays far better than the\\pcouncil. Now, excuse me. I have a\\nlot of lights to switch on… later.",
-  "fr": "Prends pas ça personnellement.\\nLe MAÎTRE paie bien mieux que le\\lconseil. Maintenant, excuse-moi.\\nJ'ai beaucoup de lumières à\\lrallumer… plus tard."
+  "fr": "Prends pas ça personnellement.\\nLe MAÎTRE paie bien mieux que le\\lconseil. Maintenant, excuse-moi.\\lJ'ai beaucoup de lumières à\\lrallumer… plus tard."
  },
  "CinnabarIsland_Text_MyPalsBoatArrived": {
   "en": "Looks like my pal's boat arrived,\\ntoo.\\pHe sent it specially here to\\nCHRONDROLIA to pick me up.",
@@ -69,7 +69,7 @@
  },
  "CinnabarIsland_Text_PlantWorker": {
   "en": "WORKER: Ever wonder why the PLANT\\nstands on this island?\\pThe SEAFOAM volcano sleeps right\\nunder the sea. All that heat boils\\pour water into steam. The steam\\nspins the turbines. Free power!\\pHalf the lights in KANTO come\\nfrom this rock.",
-  "fr": "OUVRIER : Tu te demandes pourquoi\\nla CENTRALE est sur cette île ?\\pLe volcan SEAFOAM dort juste sous\\nla mer. Toute cette chaleur fait\\nbouillir notre eau en vapeur. La\\pvapeur fait tourner les turbines.\\nÉnergie gratuite !\\pLa moitié des lumières de KANTO\\nvient de ce rocher."
+  "fr": "OUVRIER : Tu te demandes pourquoi\\nla CENTRALE est sur cette île ?\\pLe volcan SEAFOAM dort juste sous\\nla mer. Toute cette chaleur fait\\lbouillir notre eau en vapeur. La\\pvapeur fait tourner les turbines.\\nÉnergie gratuite !\\pLa moitié des lumières de KANTO\\nvient de ce rocher."
  },
  "CinnabarIsland_Text_PlantWorkerDone": {
   "en": "WORKER: Those 'workers' were\\nONYBRIS for weeks!\\pThe grid is ours again. And the\\nlights are back on. Thanks, kid!",
@@ -109,7 +109,7 @@
  },
  "CinnabarIsland_Text_RefAsk": {
   "en": "IRIS: The old lab revived a creature\\nfrom the amber. It needs two MAX\\lPOTIONS to get through the week.",
-  "fr": "IRIS : Le vieux labo a ressuscité\\nune créature de l'ambre. Il lui\\lfaut deux MAX POTIONS pour tenir la\\nsemaine."
+  "fr": "IRIS : Le vieux labo a ressuscité\\nune créature de l'ambre. Il lui\\lfaut deux MAX POTIONS pour tenir la\\lsemaine."
  },
  "CinnabarIsland_Text_RefDone": {
   "en": "IRIS: Thank you again. The REFUGE\\nis safer because of you.",
@@ -137,7 +137,7 @@
  },
  "CinnabarIsland_Text_Scientist": {
   "en": "SCIENTIST: Ten years ago the AURA\\nchanged every POKéMON's type.\\pNot our grid. Not our island.\\nThe volcano keeps it stable.\\pEverything is safe here. Really.",
-  "fr": "SCIENTIFIQUE : Il y a dix ans,\\nl'AURA a changé le type de chaque\\nPOKéMON.\\pPas notre réseau. Pas notre île.\\nLe volcan le garde stable.\\pTout est sûr ici. Vraiment."
+  "fr": "SCIENTIFIQUE : Il y a dix ans,\\nl'AURA a changé le type de chaque\\lPOKéMON.\\pPas notre réseau. Pas notre île.\\nLe volcan le garde stable.\\pTout est sûr ici. Vraiment."
  },
  "CinnabarIsland_Text_ScientistDone": {
   "en": "SCIENTIST: The cadre said the\\neruption was their doing.\\pThe coast guard lifted the sea\\nroad ban. Be careful out there.",
@@ -145,7 +145,7 @@
  },
  "CinnabarIsland_Text_ScientistsExperimentInMansion": {
   "en": "That big building is the PLANT.\\pThey say it was a burned mansion\\nlong ago. Now it runs on heat.\\pVolcano heat. Free power, forever.",
-  "fr": "Ce grand bâtiment, c'est la\\nCENTRALE.\\pOn dit que c'était un manoir brûlé\\nil y a longtemps. Maintenant, elle\\nfonctionne à la chaleur.\\pLa chaleur du volcan. De l'énergie\\ngratuite, pour toujours."
+  "fr": "Ce grand bâtiment, c'est la\\nCENTRALE.\\pOn dit que c'était un manoir brûlé\\nil y a longtemps. Maintenant, elle\\lfonctionne à la chaleur.\\pLa chaleur du volcan. De l'énergie\\ngratuite, pour toujours."
  },
  "CinnabarIsland_Text_TQ_Ask": {
   "en": "I need a MAGNET for my experiment.\\nCan you spare one?",
