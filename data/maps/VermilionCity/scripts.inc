@@ -23,7 +23,7 @@ VermilionCity_Movement_ExitSSAnne::
 
 VermilionCity_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_VERMILION_CITY
-	call_if_set FLAG_TALKED_TO_OAKS_AIDE_IN_VERMILION, VermilionCity_EventScript_HideOaksAide
+	call_if_set FLAG_GOT_HM05, VermilionCity_EventScript_HideOaksAide
 	call_if_set FLAG_GOT_HM01, VermilionCity_EventScript_EastPoliceLeave
 	setflag FLAG_HIDE_MEW_TRUCK
 	call_if_set FLAG_TOPAZE_COUNCIL, VermilionCity_EventScript_CheckFerryHint
@@ -314,11 +314,14 @@ VermilionCity_EventScript_Sailor::
 	msgbox VermilionCity_Text_SSAnneVisitsOnceAYear, MSGBOX_NPC
 	end
 
+@ Topaze (05/12) : la Route 2 a ete redessinee et son batiment est n'existe plus : l'assistant de CHEN donne
+@ lui-meme la CS05 (FLASH, indispensable au Tunnel Roche) au lieu d'envoyer le joueur sur la Route 2 (le RADAR vient du coach).
 VermilionCity_EventScript_OaksAide::
 	lock
 	faceplayer
+	goto_if_unset FLAG_GOT_HM05, Route2_EastBuilding_EventScript_Aide
 	setflag FLAG_TALKED_TO_OAKS_AIDE_IN_VERMILION
-	msgbox VermilionCity_Text_Route2AideHasPackageForYou
+	msgbox Route2_EastBuilding_Text_ExplainHM05
 	release
 	end
 
