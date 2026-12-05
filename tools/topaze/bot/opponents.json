@@ -959,7 +959,7 @@
 "party": [
 {
 "species": "SPECIES_BUTTERFREE",
-"lvl": 24,
+"lvl": 68,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_BUG_BUZZ",
@@ -970,7 +970,7 @@
 },
 {
 "species": "SPECIES_BEEDRILL",
-"lvl": 25,
+"lvl": 69,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_X_SCISSOR",
@@ -981,7 +981,7 @@
 },
 {
 "species": "SPECIES_VENOMOTH",
-"lvl": 26,
+"lvl": 70,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_BUG_BUZZ",
@@ -992,7 +992,7 @@
 },
 {
 "species": "SPECIES_PARASECT",
-"lvl": 26,
+"lvl": 70,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_SPORE",
@@ -1003,7 +1003,7 @@
 },
 {
 "species": "SPECIES_PINSIR",
-"lvl": 27,
+"lvl": 71,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_X_SCISSOR",
@@ -1014,7 +1014,7 @@
 },
 {
 "species": "SPECIES_SCYTHER",
-"lvl": 28,
+"lvl": 72,
 "item": "ITEM_SILVER_POWDER",
 "moves": [
 "MOVE_X_SCISSOR",
@@ -1033,7 +1033,7 @@
 "party": [
 {
 "species": "SPECIES_DEWGONG",
-"lvl": 30,
+"lvl": 69,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_ICE_BEAM",
@@ -1044,7 +1044,7 @@
 },
 {
 "species": "SPECIES_CLOYSTER",
-"lvl": 31,
+"lvl": 70,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_ICICLE_CRASH",
@@ -1055,7 +1055,7 @@
 },
 {
 "species": "SPECIES_JYNX",
-"lvl": 32,
+"lvl": 71,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_ICE_BEAM",
@@ -1066,7 +1066,7 @@
 },
 {
 "species": "SPECIES_SLOWBRO",
-"lvl": 32,
+"lvl": 71,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_SURF",
@@ -1077,7 +1077,7 @@
 },
 {
 "species": "SPECIES_SEADRA",
-"lvl": 33,
+"lvl": 72,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_HYDRO_PUMP",
@@ -1088,7 +1088,7 @@
 },
 {
 "species": "SPECIES_LAPRAS",
-"lvl": 34,
+"lvl": 73,
 "item": "ITEM_NEVER_MELT_ICE",
 "moves": [
 "MOVE_ICE_BEAM",
@@ -1107,7 +1107,7 @@
 "party": [
 {
 "species": "SPECIES_PERSIAN",
-"lvl": 38,
+"lvl": 70,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_DOUBLE_EDGE",
@@ -1118,7 +1118,7 @@
 },
 {
 "species": "SPECIES_CHANSEY",
-"lvl": 39,
+"lvl": 71,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_BODY_SLAM",
@@ -1129,7 +1129,7 @@
 },
 {
 "species": "SPECIES_KANGASKHAN",
-"lvl": 40,
+"lvl": 72,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_DOUBLE_EDGE",
@@ -1140,7 +1140,7 @@
 },
 {
 "species": "SPECIES_PORYGON",
-"lvl": 40,
+"lvl": 72,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_TRI_ATTACK",
@@ -1151,7 +1151,7 @@
 },
 {
 "species": "SPECIES_TAUROS",
-"lvl": 41,
+"lvl": 73,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_DOUBLE_EDGE",
@@ -1162,7 +1162,7 @@
 },
 {
 "species": "SPECIES_SNORLAX",
-"lvl": 42,
+"lvl": 74,
 "item": "ITEM_SILK_SCARF",
 "moves": [
 "MOVE_BODY_SLAM",
@@ -1181,7 +1181,7 @@
 "party": [
 {
 "species": "SPECIES_MR_MIME",
-"lvl": 44,
+"lvl": 71,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_PSYCHIC",
@@ -1192,7 +1192,7 @@
 },
 {
 "species": "SPECIES_HYPNO",
-"lvl": 45,
+"lvl": 72,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_PSYCHIC",
@@ -1203,7 +1203,7 @@
 },
 {
 "species": "SPECIES_SLOWBRO",
-"lvl": 46,
+"lvl": 73,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_PSYCHIC",
@@ -1214,7 +1214,7 @@
 },
 {
 "species": "SPECIES_EXEGGUTOR",
-"lvl": 46,
+"lvl": 73,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_PSYCHIC",
@@ -1225,7 +1225,7 @@
 },
 {
 "species": "SPECIES_STARMIE",
-"lvl": 47,
+"lvl": 74,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_SURF",
@@ -1236,7 +1236,7 @@
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 48,
+"lvl": 75,
 "item": "ITEM_TWISTED_SPOON",
 "moves": [
 "MOVE_PSYCHIC",
@@ -1255,7 +1255,7 @@
 "party": [
 {
 "species": "SPECIES_OMASTAR",
-"lvl": 46,
+"lvl": 72,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_HYDRO_PUMP",
@@ -1266,7 +1266,7 @@
 },
 {
 "species": "SPECIES_KABUTOPS",
-"lvl": 47,
+"lvl": 73,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_STONE_EDGE",
@@ -1277,7 +1277,7 @@
 },
 {
 "species": "SPECIES_GOLEM",
-"lvl": 48,
+"lvl": 74,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_EARTHQUAKE",
@@ -1288,7 +1288,7 @@
 },
 {
 "species": "SPECIES_RHYDON",
-"lvl": 48,
+"lvl": 74,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_EARTHQUAKE",
@@ -1299,7 +1299,7 @@
 },
 {
 "species": "SPECIES_AERODACTYL",
-"lvl": 49,
+"lvl": 75,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_STONE_EDGE",
@@ -1310,7 +1310,7 @@
 },
 {
 "species": "SPECIES_ONIX",
-"lvl": 50,
+"lvl": 76,
 "item": "ITEM_HARD_STONE",
 "moves": [
 "MOVE_STONE_EDGE",
@@ -1329,7 +1329,7 @@
 "party": [
 {
 "species": "SPECIES_NIDOQUEEN",
-"lvl": 50,
+"lvl": 73,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_EARTH_POWER",
@@ -1340,7 +1340,7 @@
 },
 {
 "species": "SPECIES_TANGELA",
-"lvl": 51,
+"lvl": 74,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_GIGA_DRAIN",
@@ -1351,7 +1351,7 @@
 },
 {
 "species": "SPECIES_VICTREEBEL",
-"lvl": 52,
+"lvl": 75,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_LEAF_STORM",
@@ -1362,7 +1362,7 @@
 },
 {
 "species": "SPECIES_VILEPLUME",
-"lvl": 52,
+"lvl": 75,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_GIGA_DRAIN",
@@ -1373,7 +1373,7 @@
 },
 {
 "species": "SPECIES_EXEGGUTOR",
-"lvl": 53,
+"lvl": 76,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_ENERGY_BALL",
@@ -1384,7 +1384,7 @@
 },
 {
 "species": "SPECIES_VENUSAUR",
-"lvl": 54,
+"lvl": 77,
 "item": "ITEM_MIRACLE_SEED",
 "moves": [
 "MOVE_GIGA_DRAIN",
@@ -1479,7 +1479,7 @@
 "party": [
 {
 "species": "SPECIES_NINETALES",
-"lvl": 58,
+"lvl": 75,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_FLAMETHROWER",
@@ -1490,7 +1490,7 @@
 },
 {
 "species": "SPECIES_RAPIDASH",
-"lvl": 59,
+"lvl": 76,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_FLARE_BLITZ",
@@ -1501,7 +1501,7 @@
 },
 {
 "species": "SPECIES_MAGMAR",
-"lvl": 60,
+"lvl": 77,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_FIRE_BLAST",
@@ -1512,7 +1512,7 @@
 },
 {
 "species": "SPECIES_FLAREON",
-"lvl": 60,
+"lvl": 77,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_FLARE_BLITZ",
@@ -1523,7 +1523,7 @@
 },
 {
 "species": "SPECIES_CHARIZARD",
-"lvl": 61,
+"lvl": 78,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_FLAMETHROWER",
@@ -1534,7 +1534,7 @@
 },
 {
 "species": "SPECIES_ARCANINE",
-"lvl": 62,
+"lvl": 79,
 "item": "ITEM_CHARCOAL",
 "moves": [
 "MOVE_FLARE_BLITZ",
@@ -1681,7 +1681,7 @@
 "party": [
 {
 "species": "SPECIES_RAICHU",
-"lvl": 62,
+"lvl": 76,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_THUNDERBOLT",
@@ -1692,7 +1692,7 @@
 },
 {
 "species": "SPECIES_ELECTRODE",
-"lvl": 63,
+"lvl": 77,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_THUNDERBOLT",
@@ -1703,7 +1703,7 @@
 },
 {
 "species": "SPECIES_MAGNETON",
-"lvl": 64,
+"lvl": 78,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_THUNDERBOLT",
@@ -1714,7 +1714,7 @@
 },
 {
 "species": "SPECIES_ELECTABUZZ",
-"lvl": 64,
+"lvl": 78,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_THUNDERBOLT",
@@ -1725,7 +1725,7 @@
 },
 {
 "species": "SPECIES_PORYGON",
-"lvl": 65,
+"lvl": 79,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_THUNDERBOLT",
@@ -1736,7 +1736,7 @@
 },
 {
 "species": "SPECIES_JOLTEON",
-"lvl": 66,
+"lvl": 80,
 "item": "ITEM_MAGNET",
 "moves": [
 "MOVE_THUNDER",
@@ -1755,7 +1755,7 @@
 "party": [
 {
 "species": "SPECIES_KINGLER",
-"lvl": 64,
+"lvl": 77,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_WATERFALL",
@@ -1766,7 +1766,7 @@
 },
 {
 "species": "SPECIES_VAPOREON",
-"lvl": 65,
+"lvl": 78,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_SURF",
@@ -1777,7 +1777,7 @@
 },
 {
 "species": "SPECIES_LAPRAS",
-"lvl": 66,
+"lvl": 79,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_SURF",
@@ -1788,7 +1788,7 @@
 },
 {
 "species": "SPECIES_STARMIE",
-"lvl": 66,
+"lvl": 79,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_HYDRO_PUMP",
@@ -1799,7 +1799,7 @@
 },
 {
 "species": "SPECIES_GYARADOS",
-"lvl": 67,
+"lvl": 80,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_WATERFALL",
@@ -1810,7 +1810,7 @@
 },
 {
 "species": "SPECIES_BLASTOISE",
-"lvl": 68,
+"lvl": 81,
 "item": "ITEM_MYSTIC_WATER",
 "moves": [
 "MOVE_SCALD",
@@ -1829,7 +1829,7 @@
 "party": [
 {
 "species": "SPECIES_UMBREON",
-"lvl": 68,
+"lvl": 78,
 "item": "ITEM_LEFTOVERS",
 "moves": [
 "MOVE_KNOCK_OFF",
@@ -1840,7 +1840,7 @@
 },
 {
 "species": "SPECIES_MISDREAVUS",
-"lvl": 69,
+"lvl": 79,
 "item": "ITEM_SCOPE_LENS",
 "moves": [
 "MOVE_SHADOW_BALL",
@@ -1851,7 +1851,7 @@
 },
 {
 "species": "SPECIES_SABLEYE",
-"lvl": 70,
+"lvl": 80,
 "item": "ITEM_FOCUS_BAND",
 "moves": [
 "MOVE_KNOCK_OFF",
@@ -1862,7 +1862,7 @@
 },
 {
 "species": "SPECIES_HOUNDOOM",
-"lvl": 70,
+"lvl": 80,
 "item": "ITEM_QUICK_CLAW",
 "moves": [
 "MOVE_DARK_PULSE",
@@ -1873,7 +1873,7 @@
 },
 {
 "species": "SPECIES_TYRANITAR",
-"lvl": 71,
+"lvl": 81,
 "item": "ITEM_KINGS_ROCK",
 "moves": [
 "MOVE_CRUNCH",
@@ -1884,7 +1884,7 @@
 },
 {
 "species": "SPECIES_GENGAR",
-"lvl": 72,
+"lvl": 82,
 "item": "ITEM_SPELL_TAG",
 "moves": [
 "MOVE_SHADOW_BALL",
@@ -2820,7 +2820,7 @@
 ]
 },
 "TRAINER_YOUNGSTER_JOSH": {
-"name": "JORDAN",
+"name": "JOSH",
 "class": "TRAINER_CLASS_YOUNGSTER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -3058,7 +3058,7 @@
 ]
 },
 "TRAINER_BUG_CATCHER_RICK": {
-"name": "GAUTHIER",
+"name": "RICK",
 "class": "TRAINER_CLASS_CAMPER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -3078,7 +3078,7 @@
 ]
 },
 "TRAINER_BUG_CATCHER_DOUG": {
-"name": "THIBAULT",
+"name": "DOUG",
 "class": "TRAINER_CLASS_HIKER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -3104,7 +3104,7 @@
 ]
 },
 "TRAINER_BUG_CATCHER_SAMMY": {
-"name": "VIOLETTE",
+"name": "SAMMY",
 "class": "TRAINER_CLASS_PICNICKER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -3202,7 +3202,7 @@
 ]
 },
 "TRAINER_BUG_CATCHER_KENT": {
-"name": "DYLAN",
+"name": "KENT",
 "class": "TRAINER_CLASS_BUG_CATCHER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -3222,7 +3222,7 @@
 ]
 },
 "TRAINER_BUG_CATCHER_ROBBY": {
-"name": "ADRIAN",
+"name": "ROBBY",
 "class": "TRAINER_CLASS_BUG_CATCHER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -3466,7 +3466,7 @@
 ]
 },
 "TRAINER_LASS_MIRIAM": {
-"name": "EMMA",
+"name": "MIRIAM",
 "class": "TRAINER_CLASS_LASS",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -3486,7 +3486,7 @@
 ]
 },
 "TRAINER_LASS_IRIS": {
-"name": "LOLA",
+"name": "IRIS",
 "class": "TRAINER_CLASS_LASS",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -4546,7 +4546,7 @@
 ]
 },
 "TRAINER_SUPER_NERD_JOVAN": {
-"name": "EDOUARD",
+"name": "JOVAN",
 "class": "TRAINER_CLASS_SUPER_NERD",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -5191,7 +5191,7 @@
 ]
 },
 "TRAINER_HIKER_LENNY": {
-"name": "THOMAS",
+"name": "LENNY",
 "class": "TRAINER_CLASS_HIKER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -5223,7 +5223,7 @@
 ]
 },
 "TRAINER_HIKER_OLIVER": {
-"name": "BASIL",
+"name": "OLIVER",
 "class": "TRAINER_CLASS_HIKER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -13672,7 +13672,7 @@
 ]
 },
 "TRAINER_PICNICKER_LEAH": {
-"name": "CHLOE",
+"name": "LEAH",
 "class": "TRAINER_CLASS_PICNICKER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -15185,7 +15185,7 @@
 ]
 },
 "TRAINER_BUG_CATCHER_ANTHONY": {
-"name": "VINCENT",
+"name": "ANTHONY",
 "class": "TRAINER_CLASS_CAMPER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
@@ -15211,7 +15211,7 @@
 ]
 },
 "TRAINER_BUG_CATCHER_CHARLIE": {
-"name": "NATHAN",
+"name": "CHARLIE",
 "class": "TRAINER_CLASS_HIKER",
 "double": false,
 "ai": "AI_SCRIPT_CHECK_BAD_MOVE",
