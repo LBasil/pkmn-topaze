@@ -3655,6 +3655,8 @@ u8 IsMonDisobedient(void)
             obedienceLevel = 50;
         if (FlagGet(FLAG_BADGE06_GET))
             obedienceLevel = 70;
+        if (FlagGet(FLAG_BADGE07_GET))      // Topaze : le BADGE TOPAZE annonce l'obeissance jusqu'au niv. 90
+            obedienceLevel = 90;
     }
 
     if (gBattleMons[gBattlerAttacker].level <= obedienceLevel)

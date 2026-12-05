@@ -187,19 +187,19 @@
 "party": [
 {
 "species": "SPECIES_SHARPEDO",
-"lvl": 48,
+"lvl": 55,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GROWLITHE",
-"lvl": 49,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_MAGMAR",
-"lvl": 49,
+"lvl": 56,
 "item": null,
 "moves": []
 }
@@ -285,19 +285,19 @@
 "party": [
 {
 "species": "SPECIES_NIDORINO",
-"lvl": 49,
+"lvl": 55,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ARCANINE",
-"lvl": 50,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_NIDORINA",
-"lvl": 49,
+"lvl": 55,
 "item": null,
 "moves": []
 }
@@ -495,19 +495,19 @@
 "party": [
 {
 "species": "SPECIES_RAPIDASH",
-"lvl": 49,
+"lvl": 55,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_HOUNDOOM",
-"lvl": 50,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_MIGHTYENA",
-"lvl": 48,
+"lvl": 54,
 "item": null,
 "moves": []
 }
@@ -2367,31 +2367,31 @@
 "party": [
 {
 "species": "SPECIES_ARBOK",
-"lvl": 47,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_WEEZING",
-"lvl": 47,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_NIDOKING",
-"lvl": 48,
+"lvl": 57,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_CROBAT",
-"lvl": 48,
+"lvl": 57,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 50,
+"lvl": 59,
 "item": null,
 "moves": []
 }
@@ -2405,31 +2405,31 @@
 "party": [
 {
 "species": "SPECIES_ARIADOS",
-"lvl": 51,
+"lvl": 55,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_SHARPEDO",
-"lvl": 52,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_VENOMOTH",
-"lvl": 52,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_CROBAT",
-"lvl": 53,
+"lvl": 57,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GENGAR",
-"lvl": 54,
+"lvl": 58,
 "item": null,
 "moves": []
 }
@@ -9471,25 +9471,25 @@
 "party": [
 {
 "species": "SPECIES_WEEZING",
-"lvl": 40,
+"lvl": 47,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ARBOK",
-"lvl": 41,
+"lvl": 48,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 42,
+"lvl": 49,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_NIDOKING",
-"lvl": 43,
+"lvl": 50,
 "item": null,
 "moves": []
 }
@@ -12298,31 +12298,31 @@
 "party": [
 {
 "species": "SPECIES_PIDGEOT",
-"lvl": 41,
+"lvl": 45,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GROWLITHE",
-"lvl": 43,
+"lvl": 47,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_EXEGGCUTE",
-"lvl": 39,
+"lvl": 43,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 39,
+"lvl": 43,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_BLASTOISE",
-"lvl": 45,
+"lvl": 49,
 "item": null,
 "moves": []
 }
@@ -12336,31 +12336,31 @@
 "party": [
 {
 "species": "SPECIES_PIDGEOT",
-"lvl": 41,
+"lvl": 45,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GYARADOS",
-"lvl": 43,
+"lvl": 47,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GROWLITHE",
-"lvl": 39,
+"lvl": 43,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 39,
+"lvl": 43,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_VENUSAUR",
-"lvl": 45,
+"lvl": 49,
 "item": null,
 "moves": []
 }
@@ -12374,31 +12374,31 @@
 "party": [
 {
 "species": "SPECIES_PIDGEOT",
-"lvl": 41,
+"lvl": 45,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_EXEGGCUTE",
-"lvl": 43,
+"lvl": 47,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GYARADOS",
-"lvl": 39,
+"lvl": 43,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 39,
+"lvl": 43,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_CHARIZARD",
-"lvl": 45,
+"lvl": 49,
 "item": null,
 "moves": []
 }
@@ -12412,7 +12412,7 @@
 "party": [
 {
 "species": "SPECIES_PIDGEOT",
-"lvl": 53,
+"lvl": 56,
 "item": null,
 "moves": [
 "MOVE_FEATHER_DANCE",
@@ -12423,7 +12423,7 @@
 },
 {
 "species": "SPECIES_RHYHORN",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_TAKE_DOWN",
@@ -12434,7 +12434,7 @@
 },
 {
 "species": "SPECIES_GROWLITHE",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_FLAME_WHEEL",
@@ -12445,7 +12445,7 @@
 },
 {
 "species": "SPECIES_EXEGGCUTE",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_SOLAR_BEAM",
@@ -12456,7 +12456,7 @@
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 53,
+"lvl": 56,
 "item": null,
 "moves": [
 "MOVE_PSYCHIC",
@@ -12467,7 +12467,7 @@
 },
 {
 "species": "SPECIES_BLASTOISE",
-"lvl": 59,
+"lvl": 62,
 "item": null,
 "moves": [
 "MOVE_WATER_GUN",
@@ -12486,7 +12486,7 @@
 "party": [
 {
 "species": "SPECIES_PIDGEOT",
-"lvl": 53,
+"lvl": 56,
 "item": null,
 "moves": [
 "MOVE_FEATHER_DANCE",
@@ -12497,7 +12497,7 @@
 },
 {
 "species": "SPECIES_RHYHORN",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_TAKE_DOWN",
@@ -12508,7 +12508,7 @@
 },
 {
 "species": "SPECIES_GYARADOS",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_HYDRO_PUMP",
@@ -12519,7 +12519,7 @@
 },
 {
 "species": "SPECIES_GROWLITHE",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_FLAME_WHEEL",
@@ -12530,7 +12530,7 @@
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 53,
+"lvl": 56,
 "item": null,
 "moves": [
 "MOVE_PSYCHIC",
@@ -12541,7 +12541,7 @@
 },
 {
 "species": "SPECIES_VENUSAUR",
-"lvl": 59,
+"lvl": 62,
 "item": null,
 "moves": [
 "MOVE_RAZOR_LEAF",
@@ -12560,7 +12560,7 @@
 "party": [
 {
 "species": "SPECIES_PIDGEOT",
-"lvl": 53,
+"lvl": 56,
 "item": null,
 "moves": [
 "MOVE_FEATHER_DANCE",
@@ -12571,7 +12571,7 @@
 },
 {
 "species": "SPECIES_RHYHORN",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_TAKE_DOWN",
@@ -12582,7 +12582,7 @@
 },
 {
 "species": "SPECIES_EXEGGCUTE",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_SOLAR_BEAM",
@@ -12593,7 +12593,7 @@
 },
 {
 "species": "SPECIES_GYARADOS",
-"lvl": 50,
+"lvl": 53,
 "item": null,
 "moves": [
 "MOVE_HYDRO_PUMP",
@@ -12604,7 +12604,7 @@
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 53,
+"lvl": 56,
 "item": null,
 "moves": [
 "MOVE_PSYCHIC",
@@ -12615,7 +12615,7 @@
 },
 {
 "species": "SPECIES_CHARIZARD",
-"lvl": 59,
+"lvl": 62,
 "item": null,
 "moves": [
 "MOVE_FLAMETHROWER",
@@ -20690,31 +20690,31 @@
 "party": [
 {
 "species": "SPECIES_SWELLOW",
-"lvl": 50,
+"lvl": 55,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_LINOONE",
-"lvl": 50,
+"lvl": 55,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_VIGOROTH",
-"lvl": 51,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_DELCATTY",
-"lvl": 51,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_SCEPTILE",
-"lvl": 52,
+"lvl": 57,
 "item": null,
 "moves": []
 }
@@ -20728,31 +20728,31 @@
 "party": [
 {
 "species": "SPECIES_ROSELIA",
-"lvl": 51,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_MANECTRIC",
-"lvl": 51,
+"lvl": 56,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALTARIA",
-"lvl": 52,
+"lvl": 57,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_WAILORD",
-"lvl": 52,
+"lvl": 57,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_BLAZIKEN",
-"lvl": 53,
+"lvl": 58,
 "item": null,
 "moves": []
 }
@@ -20766,31 +20766,31 @@
 "party": [
 {
 "species": "SPECIES_ABSOL",
-"lvl": 52,
+"lvl": 57,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_EXPLOUD",
-"lvl": 52,
+"lvl": 57,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_FLYGON",
-"lvl": 53,
+"lvl": 58,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GARDEVOIR",
-"lvl": 53,
+"lvl": 58,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_SWAMPERT",
-"lvl": 54,
+"lvl": 59,
 "item": null,
 "moves": []
 }
@@ -20804,31 +20804,31 @@
 "party": [
 {
 "species": "SPECIES_UMBREON",
-"lvl": 53,
+"lvl": 58,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ESPEON",
-"lvl": 53,
+"lvl": 58,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_AMPHAROS",
-"lvl": 54,
+"lvl": 59,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_STEELIX",
-"lvl": 54,
+"lvl": 59,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_TYPHLOSION",
-"lvl": 55,
+"lvl": 60,
 "item": null,
 "moves": []
 }
@@ -20842,31 +20842,31 @@
 "party": [
 {
 "species": "SPECIES_TOGETIC",
-"lvl": 54,
+"lvl": 59,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_XATU",
-"lvl": 54,
+"lvl": 59,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_AZUMARILL",
-"lvl": 55,
+"lvl": 60,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_QUAGSIRE",
-"lvl": 55,
+"lvl": 60,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_MEGANIUM",
-"lvl": 56,
+"lvl": 61,
 "item": null,
 "moves": []
 }
@@ -20880,37 +20880,37 @@
 "party": [
 {
 "species": "SPECIES_CLEFABLE",
-"lvl": 55,
+"lvl": 59,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_VAPOREON",
-"lvl": 55,
+"lvl": 59,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_DUGTRIO",
-"lvl": 56,
+"lvl": 60,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 56,
+"lvl": 60,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_SNORLAX",
-"lvl": 57,
+"lvl": 61,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_VENUSAUR",
-"lvl": 58,
+"lvl": 62,
 "item": null,
 "moves": []
 }
@@ -20924,37 +20924,37 @@
 "party": [
 {
 "species": "SPECIES_JOLTEON",
-"lvl": 56,
+"lvl": 60,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GENGAR",
-"lvl": 56,
+"lvl": 60,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_MACHAMP",
-"lvl": 57,
+"lvl": 61,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_EXEGGUTOR",
-"lvl": 57,
+"lvl": 61,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_BLASTOISE",
-"lvl": 58,
+"lvl": 62,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_CHARIZARD",
-"lvl": 59,
+"lvl": 63,
 "item": null,
 "moves": []
 }
@@ -20968,37 +20968,37 @@
 "party": [
 {
 "species": "SPECIES_PIDGEOT",
-"lvl": 58,
+"lvl": 61,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ALAKAZAM",
-"lvl": 58,
+"lvl": 61,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_RHYDON",
-"lvl": 59,
+"lvl": 62,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GYARADOS",
-"lvl": 59,
+"lvl": 62,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ARCANINE",
-"lvl": 60,
+"lvl": 63,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_EXEGGUTOR",
-"lvl": 61,
+"lvl": 64,
 "item": null,
 "moves": []
 }
@@ -21012,37 +21012,37 @@
 "party": [
 {
 "species": "SPECIES_ALTARIA",
-"lvl": 59,
+"lvl": 62,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_BANETTE",
-"lvl": 59,
+"lvl": 62,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_WALREIN",
-"lvl": 60,
+"lvl": 63,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_LUDICOLO",
-"lvl": 60,
+"lvl": 63,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_MILOTIC",
-"lvl": 61,
+"lvl": 64,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_ABSOL",
-"lvl": 62,
+"lvl": 65,
 "item": null,
 "moves": []
 }
@@ -21056,37 +21056,37 @@
 "party": [
 {
 "species": "SPECIES_TAUROS",
-"lvl": 61,
-"item": null,
-"moves": []
-},
-{
-"species": "SPECIES_EXEGGUTOR",
-"lvl": 61,
-"item": null,
-"moves": []
-},
-{
-"species": "SPECIES_GYARADOS",
-"lvl": 62,
-"item": null,
-"moves": []
-},
-{
-"species": "SPECIES_ARCANINE",
-"lvl": 62,
-"item": null,
-"moves": []
-},
-{
-"species": "SPECIES_SNORLAX",
 "lvl": 63,
 "item": null,
 "moves": []
 },
 {
-"species": "SPECIES_DRAGONITE",
+"species": "SPECIES_EXEGGUTOR",
+"lvl": 63,
+"item": null,
+"moves": []
+},
+{
+"species": "SPECIES_GYARADOS",
 "lvl": 64,
+"item": null,
+"moves": []
+},
+{
+"species": "SPECIES_ARCANINE",
+"lvl": 64,
+"item": null,
+"moves": []
+},
+{
+"species": "SPECIES_SNORLAX",
+"lvl": 65,
+"item": null,
+"moves": []
+},
+{
+"species": "SPECIES_DRAGONITE",
+"lvl": 66,
 "item": null,
 "moves": []
 }
@@ -21100,37 +21100,37 @@
 "party": [
 {
 "species": "SPECIES_CROBAT",
-"lvl": 64,
+"lvl": 65,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_HOUNDOOM",
-"lvl": 64,
+"lvl": 65,
 "item": null,
 "moves": []
 },
 {
 "species": "SPECIES_GENGAR",
-"lvl": 65,
-"item": null,
-"moves": []
-},
-{
-"species": "SPECIES_TYRANITAR",
-"lvl": 65,
-"item": null,
-"moves": []
-},
-{
-"species": "SPECIES_SALAMENCE",
 "lvl": 66,
 "item": null,
 "moves": []
 },
 {
-"species": "SPECIES_METAGROSS",
+"species": "SPECIES_TYRANITAR",
+"lvl": 66,
+"item": null,
+"moves": []
+},
+{
+"species": "SPECIES_SALAMENCE",
 "lvl": 67,
+"item": null,
+"moves": []
+},
+{
+"species": "SPECIES_METAGROSS",
+"lvl": 68,
 "item": null,
 "moves": []
 }

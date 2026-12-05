@@ -2,7 +2,7 @@ ViridianCity_Text_CanCarryMonsAnywhere::
     .string "Ten years ago, the AURA changed\n"
     .string "every POKéMON's TYPE overnight.\p"
     .string "My dad still can't believe his\n"
-    .string "GROWLITHE is part ICE now.$"
+    .string "GROWLITHE is part WATER now.$"
 
 ViridianCity_Text_GymClosedWonderWhoLeaderIs::
     .string "This GYM has been closed ever since\n"

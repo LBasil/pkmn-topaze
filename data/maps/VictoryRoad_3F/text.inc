@@ -28,7 +28,7 @@ VictoryRoad_3F_Text_GeorgeDefeat::
     .string "The rumors were true!$"
 
 VictoryRoad_3F_Text_GeorgePostBattle::
-    .string "So, it was you who beat GIOVANNI\n"
+    .string "So, it was you who beat KRONOS\n"
     .string "of TEAM ONYBRIS?$"
 
 VictoryRoad_3F_Text_AlexaIntro::
