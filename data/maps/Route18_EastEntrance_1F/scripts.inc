@@ -4,7 +4,9 @@ Route18_EastEntrance_1F_MapScripts::
 
 Route18_EastEntrance_1F_OnTransition::
 	clearflag FLAG_SYS_ON_CYCLING_ROAD
-	call_if_set FLAG_GOT_BICYCLE, Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger
+	@ Topaze (05/12) : la route cyclable se fait a pied depuis BOURG QUARTZ (pas de porte nord) : exiger le VELO
+	@ pour en repartir enfermait a AMETHIOLITE un joueur sans velo (sortie est fermee jusqu'au 5e badge, mer fermee).
+	call Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger
 	end
 
 Route18_EastEntrance_1F_EventScript_DisableNeedBikeTrigger::
