@@ -51,7 +51,7 @@ class Brain:
         a = sym('gBattleMons') + 0x58 * i; b = s.e.peek(a, 0x58)
         return dict(species=struct.unpack_from('<H', b, 0)[0], atk=struct.unpack_from('<H', b, 2)[0], moves=list(struct.unpack_from('<4H', b, 0x0C)),
                     type1=b[0x21], type2=b[0x22], pp=list(b[0x24:0x28]), hp=struct.unpack_from('<H', b, 0x28)[0], level=b[0x2A],
-                    maxhp=struct.unpack_from('<H', b, 0x2C)[0], status=struct.unpack_from('<I', b, 0x4C)[0])
+                    maxhp=struct.unpack_from('<H', b, 0x2C)[0], status=struct.unpack_from('<I', b, 0x4C)[0], ability=b[0x20])
     def party(s, enemy=False):
         base = sym('gEnemyParty') if enemy else sym('gPlayerParty')
         n = s.e.peek(sym('gEnemyPartyCount') if enemy else sym('gPlayerPartyCount'), 1)[0]
@@ -79,12 +79,22 @@ class Brain:
         m = s.move(mid)
         if m['power'] <= 1 or m['effect'] in BAD_EFFECTS: return 0
         e = s.eff(m['type'], foe['type1'], foe['type2'])
+        if IMMUNE_ABILITY.get(foe.get('ability')) == m['type']: e = 0      # Levitation, Absorb Volt/Eau, Torche
+        if (mid, foe['species']) in getattr(s, '_useless', set()): e = 0   # deja essayee sans effet sur cette espece
         stab = 15 if m['type'] in (user['type1'], user['type2']) else 10
         v = m['power'] * stab * e * max(m['acc'], 70 if m['acc'] == 0 else m['acc']) / 100.0
         if m['effect'] in (27, 28, 31, 63): v *= 0.6        # attaques en 2 temps / recul lourd
         return v
     def pick_move(s):
         u, f = s.bm(0), s.bm(1)
+        last = getattr(s, '_last_pick', None)        # apprentissage : une attaque qui n'a rien fait (talent, immunite) est ecartee
+        if last and last[1] == f['species'] and last[2] == f['hp'] and last[3] == f['maxhp']:
+            s._miss = getattr(s, '_miss', {}); k = (last[0], f['species']); s._miss[k] = s._miss.get(k, 0) + 1
+            if s._miss[k] >= 2: s._useless = getattr(s, '_useless', set()) | {k}
+        bi = s._pick_move(u, f)
+        s._last_pick = (u['moves'][bi], f['species'], f['hp'], f['maxhp'])
+        return bi
+    def _pick_move(s, u, f):
         best, bi = -1, 0
         for i, mid in enumerate(u['moves']):
             if mid == 0 or u['pp'][i] == 0: continue
@@ -113,6 +123,7 @@ class Brain:
 
 # ======================================================================================================================
 # Pilote : mixin a ajouter a Auto (voir real_run.py)
+IMMUNE_ABILITY = {26: 4, 10: 13, 11: 11, 18: 10}      # talent -> type annule (Levitation: Sol, Absorb Volt, Absorb Eau, Torche)
 KEYSEQ = {0: (0, 0), 1: (1, 0), 2: (0, 1), 3: (1, 1)}      # curseur 2x2 -> (colonne, ligne)
 _TID = {}
 def trainer_id(n):
