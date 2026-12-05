@@ -7,6 +7,9 @@ et leurs types (ceux du hack) les justifient :
 - Otaria et Kokiyas (Eau, Glace a l'evolution) : le bassin enneige de Bourg Quartz (surf et Bonne/Super Canne) ;
 - Elektek (Electrik) : la Centrale de la Route 10 ;
 - Magmar (Feu) : le volcan Ecume.
+Diversite : la centrale de Chrondrolia (ex-Manoir) recoit une faune electrique (Magneton, Electrode, Elektek,
+Raichu) a cote des rats et des fumees ; Excelangue sur la Route 11 (absent de la version Rouge Feu) ;
+Sablaireau sur la Route 23 ; Magmar aussi au fond du volcan.
 Usage : python3 docs/topaze/qa_wild_species.py .   (idempotent : chaque emplacement recoit une valeur absolue)
 """
 import json, sys, os
@@ -30,6 +33,31 @@ SLOTS = {
     ('MAP_SEAFOAM_ISLANDS_1F', 'land_mons', 9): ('SPECIES_MAGMAR', 51, 51),   # 4 %
     ('MAP_SEAFOAM_ISLANDS_B1F', 'land_mons', 9): ('SPECIES_MAGMAR', 51, 51),
     ('MAP_SEAFOAM_ISLANDS_B2F', 'land_mons', 9): ('SPECIES_MAGMAR', 52, 52),
+    ('MAP_ROUTE11', 'land_mons', 10): ('SPECIES_LICKITUNG', 25, 25),     # 1 %
+    ('MAP_ROUTE23', 'land_mons', 8): ('SPECIES_SANDSLASH', 52, 52),
+    ('MAP_ROUTE23', 'land_mons', 10): ('SPECIES_SANDSLASH', 54, 54),
+    ('MAP_SEAFOAM_ISLANDS_B3F', 'land_mons', 9): ('SPECIES_MAGMAR', 52, 52),
+    ('MAP_SEAFOAM_ISLANDS_B4F', 'land_mons', 9): ('SPECIES_MAGMAR', 53, 53),
+    ('MAP_POKEMON_MANSION_1F', 'land_mons', 0): ('SPECIES_MAGNETON', 47, 47),
+    ('MAP_POKEMON_MANSION_1F', 'land_mons', 2): ('SPECIES_ELECTRODE', 48, 48),
+    ('MAP_POKEMON_MANSION_1F', 'land_mons', 4): ('SPECIES_ELECTABUZZ', 48, 48),
+    ('MAP_POKEMON_MANSION_1F', 'land_mons', 8): ('SPECIES_MAGNETON', 50, 50),
+    ('MAP_POKEMON_MANSION_1F', 'land_mons', 10): ('SPECIES_RAICHU', 50, 50),
+    ('MAP_POKEMON_MANSION_2F', 'land_mons', 0): ('SPECIES_MAGNETON', 47, 47),
+    ('MAP_POKEMON_MANSION_2F', 'land_mons', 2): ('SPECIES_ELECTRODE', 48, 48),
+    ('MAP_POKEMON_MANSION_2F', 'land_mons', 4): ('SPECIES_ELECTABUZZ', 48, 48),
+    ('MAP_POKEMON_MANSION_2F', 'land_mons', 8): ('SPECIES_MAGNETON', 50, 50),
+    ('MAP_POKEMON_MANSION_2F', 'land_mons', 10): ('SPECIES_RAICHU', 50, 50),
+    ('MAP_POKEMON_MANSION_3F', 'land_mons', 0): ('SPECIES_MAGNETON', 47, 47),
+    ('MAP_POKEMON_MANSION_3F', 'land_mons', 2): ('SPECIES_ELECTRODE', 48, 48),
+    ('MAP_POKEMON_MANSION_3F', 'land_mons', 4): ('SPECIES_ELECTABUZZ', 48, 48),
+    ('MAP_POKEMON_MANSION_3F', 'land_mons', 8): ('SPECIES_MAGNETON', 50, 50),
+    ('MAP_POKEMON_MANSION_3F', 'land_mons', 10): ('SPECIES_RAICHU', 50, 50),
+    ('MAP_POKEMON_MANSION_B1F', 'land_mons', 0): ('SPECIES_MAGNETON', 47, 47),
+    ('MAP_POKEMON_MANSION_B1F', 'land_mons', 2): ('SPECIES_ELECTRODE', 48, 48),
+    ('MAP_POKEMON_MANSION_B1F', 'land_mons', 4): ('SPECIES_ELECTABUZZ', 48, 48),
+    ('MAP_POKEMON_MANSION_B1F', 'land_mons', 8): ('SPECIES_MAGNETON', 50, 50),
+    ('MAP_POKEMON_MANSION_B1F', 'land_mons', 10): ('SPECIES_RAICHU', 50, 50),
 }
 
 
